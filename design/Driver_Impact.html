@@ -1,0 +1,942 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Driver Impact — VOLTRESCUE AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="31afa6049bce6deb===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'cyan-pulse': '#00E5FF',
+        'neon-blue': '#3B82F6',
+        'teal-verified': '#14B8A6',
+        'success': '#10B981',
+        'on-success': '#022C22',
+        'success-container': '#064E3B',
+        'on-success-container': '#A7F3D0',
+        'warning': '#F59E0B',
+        'on-warning': '#451A03',
+        'warning-container': '#78350F',
+        'on-warning-container': '#FDE68A',
+        'info': '#38BDF8',
+        'on-info': '#082F49',
+        'light-primary': '#006875',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#00E5FF',
+        'light-on-primary-container': '#00626E',
+        'light-secondary': '#0058BE',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#2170E4',
+        'light-on-secondary-container': '#FEFCFF',
+        'light-tertiary': '#006B5F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#5CE6D2',
+        'light-on-tertiary-container': '#00655A',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9FF',
+        'light-on-background': '#171C25',
+        'light-surface': '#F9F9FF',
+        'light-surface-dim': '#D6D9E7',
+        'light-surface-bright': '#F9F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F3FF',
+        'light-surface-container': '#EAEDFB',
+        'light-surface-container-high': '#E5E8F5',
+        'light-surface-container-highest': '#DFE2F0',
+        'light-on-surface': '#171C25',
+        'light-surface-variant': '#D6E5E9',
+        'light-on-surface-variant': '#3B494C',
+        'light-outline': '#6B7A7D',
+        'light-outline-variant': '#BAC9CC',
+        'light-inverse-surface': '#2C303B',
+        'light-inverse-on-surface': '#EDF0FE',
+        'light-inverse-primary': '#00DAF3',
+        'dark-primary': '#C3F5FF',
+        'dark-on-primary': '#00363D',
+        'dark-primary-container': '#00E5FF',
+        'dark-on-primary-container': '#00363D',
+        'dark-secondary': '#ADC6FF',
+        'dark-on-secondary': '#002E6A',
+        'dark-secondary-container': '#0566D9',
+        'dark-on-secondary-container': '#E6ECFF',
+        'dark-tertiary': '#9AFFEE',
+        'dark-on-tertiary': '#003731',
+        'dark-tertiary-container': '#5CE6D2',
+        'dark-on-tertiary-container': '#003731',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0A0E17',
+        'dark-on-background': '#DFE2F0',
+        'dark-surface': '#0F131D',
+        'dark-surface-dim': '#0A0E17',
+        'dark-surface-bright': '#262A34',
+        'dark-surface-container-lowest': '#070A12',
+        'dark-surface-container-low': '#141925',
+        'dark-surface-container': '#19202E',
+        'dark-surface-container-high': '#21293A',
+        'dark-surface-container-highest': '#2B3447',
+        'dark-on-surface': '#E6E9F5',
+        'dark-surface-variant': '#2B3648',
+        'dark-on-surface-variant': '#BAC9CC',
+        'dark-outline': '#7D8C96',
+        'dark-outline-variant': '#2B374A',
+        'dark-inverse-surface': '#DFE2F0',
+        'dark-inverse-on-surface': '#171C25',
+        'dark-inverse-primary': '#006875',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Geist"', 'sans-serif'],
+        'body': ['"Geist"', 'sans-serif'],
+        'label': ['"Geist"', 'sans-serif'],
+        'mono': ['"Geist Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-background text-dark-on-background font-body min-h-screen antialiased">
+  <div class="flex min-h-screen">
+    <!-- Desktop Sidebar -->
+    <aside id="app-sidebar" class="hidden lg:flex flex-col w-64 min-h-screen bg-dark-surface border-r border-dark-outline-variant shrink-0 transition-all duration-surface-enter">
+      <div class="h-16 px-gutter-md flex items-center justify-between border-b border-dark-outline-variant">
+        <a href="../landing/LandingPage.html" class="flex items-center gap-gutter-sm overflow-hidden">
+          <span class="w-8 h-8 rounded bg-dark-primary-container text-dark-on-primary-container flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">bolt</span>
+          </span>
+          <span class="sidebar-label font-headline text-title-md text-dark-on-surface whitespace-nowrap">VOLTRESCUE <span class="text-cyan-pulse">AI</span></span>
+        </a>
+      </div>
+      <nav aria-label="Dashboard Navigation" class="flex-1 p-gutter-sm flex flex-col gap-gutter-xs overflow-y-auto">
+        <a href="../landing/LandingPage.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">home</span>
+          <span class="sidebar-label font-label text-label-lg">Overview</span>
+        </a>
+        <a href="../command-center/CommandCenter.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">dashboard</span>
+          <span class="sidebar-label font-label text-label-lg">Command Center</span>
+        </a>
+        <a href="../fault-intelligence/FaultIntelligence.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">troubleshoot</span>
+          <span class="sidebar-label font-label text-label-lg">Fault Intelligence</span>
+        </a>
+        <a href="../station-network/StationNetwork.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">hub</span>
+          <span class="sidebar-label font-label text-label-lg">Station Network</span>
+        </a>
+        <a href="../ai-agent-control/AIAgentControlRoom.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">smart_toy</span>
+          <span class="sidebar-label font-label text-label-lg">AI Agent Control</span>
+        </a>
+        <a href="../technicians/TechnicianManagement.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">engineering</span>
+          <span class="sidebar-label font-label text-label-lg">Technicians</span>
+        </a>
+        <a href="DriverImpact.html" aria-current="page" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded bg-dark-surface-container-high border border-cyan-pulse/40 text-dark-primary">
+          <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">electric_moped</span>
+          <span class="sidebar-label font-label text-label-lg">Driver Impact</span>
+        </a>
+        <a href="../analytics/Analytics.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">monitoring</span>
+          <span class="sidebar-label font-label text-label-lg">Analytics</span>
+        </a>
+        <a href="../incident-history/IncidentHistory.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">history</span>
+          <span class="sidebar-label font-label text-label-lg">Incident History</span>
+        </a>
+        <a href="../settings/Settings.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">settings</span>
+          <span class="sidebar-label font-label text-label-lg">Settings</span>
+        </a>
+      </nav>
+      <div class="p-gutter-sm border-t border-dark-outline-variant">
+        <button type="button" onclick="toggleSidebar()" class="w-full flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface cursor-pointer">
+          <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">left_panel_close</span>
+          <span class="sidebar-label font-label text-label-md">Collapse Sidebar</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-nav-drawer" class="fixed inset-0 z-50 lg:hidden" hidden>
+      <div class="fixed inset-0 bg-dark-background/80 backdrop-blur-sm" onclick="closeMobileNav()"></div>
+      <aside class="relative w-72 max-w-[85vw] min-h-screen bg-dark-surface border-r border-dark-outline-variant flex flex-col z-10">
+        <div class="h-16 px-gutter-md flex items-center justify-between border-b border-dark-outline-variant">
+          <a href="../landing/LandingPage.html" class="flex items-center gap-gutter-sm">
+            <span class="w-8 h-8 rounded bg-dark-primary-container text-dark-on-primary-container flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">bolt</span>
+            </span>
+            <span class="font-headline text-title-md text-dark-on-surface">VOLTRESCUE <span class="text-cyan-pulse">AI</span></span>
+          </a>
+          <button type="button" onclick="closeMobileNav()" aria-label="Close navigation menu" class="p-gutter-xs rounded text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container cursor-pointer">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <nav aria-label="Mobile Navigation" class="flex-1 p-gutter-sm flex flex-col gap-gutter-xs overflow-y-auto">
+          <a href="../landing/LandingPage.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface">
+            <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">home</span>
+            <span class="font-label text-label-lg">Overview</span>
+          </a>
+          <a href="../command-center/CommandCenter.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface">
+            <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">dashboard</span>
+            <span class="font-label text-label-lg">Command Center</span>
+          </a>
+          <a href="../fault-intelligence/FaultIntelligence.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface">
+            <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">troubleshoot</span>
+            <span class="font-label text-label-lg">Fault Intelligence</span>
+          </a>
+          <a href="../station-network/StationNetwork.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface">
+            <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">hub</span>
+            <span class="font-label text-label-lg">Station Network</span>
+          </a>
+          <a href="../ai-agent-control/AIAgentControlRoom.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface">
+            <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">smart_toy</span>
+            <span class="font-label text-label-lg">AI Agent Control</span>
+          </a>
+          <a href="../technicians/TechnicianManagement.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface">
+            <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">engineering</span>
+            <span class="font-label text-label-lg">Technicians</span>
+          </a>
+          <a href="DriverImpact.html" aria-current="page" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded bg-dark-surface-container-high border border-cyan-pulse/40 text-dark-primary">
+            <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">electric_moped</span>
+            <span class="font-label text-label-lg">Driver Impact</span>
+          </a>
+          <a href="../analytics/Analytics.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface">
+            <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">monitoring</span>
+            <span class="font-label text-label-lg">Analytics</span>
+          </a>
+          <a href="../incident-history/IncidentHistory.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface">
+            <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">history</span>
+            <span class="font-label text-label-lg">Incident History</span>
+          </a>
+          <a href="../settings/Settings.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface">
+            <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">settings</span>
+            <span class="font-label text-label-lg">Settings</span>
+          </a>
+        </nav>
+      </aside>
+    </div>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <!-- Sticky Topbar -->
+      <header class="sticky top-0 z-30 h-16 bg-dark-surface/85 backdrop-blur-md border-b border-dark-outline-variant px-gutter-md md:px-gutter-lg flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm flex-1 max-w-md">
+          <button type="button" onclick="openMobileNav()" aria-label="Open navigation menu" class="lg:hidden p-gutter-xs rounded text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container cursor-pointer shrink-0">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+          <div class="relative flex items-center w-full">
+            <span class="material-symbols-outlined absolute left-gutter-md text-dark-on-surface-variant text-title-md pointer-events-none" aria-hidden="true">search</span>
+            <input id="rider-search" type="search" oninput="applyFilters()" placeholder="Search rider ID, hub, alternative station..." class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant pl-10 pr-gutter-md py-gutter-xs font-body text-body-md text-dark-on-surface placeholder:text-dark-outline focus:border-cyan-pulse focus:ring-1 focus:ring-cyan-pulse">
+          </div>
+        </div>
+        <div class="flex items-center gap-gutter-md">
+          <span class="hidden sm:inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant font-mono text-mono-sm text-teal-verified">
+            <span class="w-2 h-2 rounded-full bg-teal-verified" aria-hidden="true"></span>
+            DEMO DATA · 0 Stranded
+          </span>
+          <div class="flex items-center gap-gutter-sm pl-gutter-sm border-l border-dark-outline-variant">
+            <div class="w-8 h-8 rounded-full bg-dark-secondary-container text-dark-on-secondary-container flex items-center justify-center font-label text-label-md">EV</div>
+            <div class="hidden md:block">
+              <p class="font-label text-label-md text-dark-on-surface leading-tight">Elena Vance</p>
+              <p class="font-body text-body-sm text-dark-on-surface-variant leading-tight">NOC Lead</p>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="flex-1 p-gutter-md md:p-gutter-lg flex flex-col gap-gutter-lg">
+        <!-- Header Row -->
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-gutter-md">
+          <div>
+            <div class="flex items-center gap-gutter-sm mb-gutter-xs">
+              <span class="px-gutter-sm py-0.5 rounded-full bg-dark-surface-container border border-cyan-pulse/30 font-mono text-mono-sm text-cyan-pulse">RIDER PROTECTION</span>
+              <span class="font-mono text-mono-sm text-dark-on-surface-variant">Demo Telemetry · Auto-Reroute Engine</span>
+            </div>
+            <h1 class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface">Driver Impact &amp; Rerouting</h1>
+            <p class="font-body text-body-md text-dark-on-surface-variant">Monitor riders approaching faulted hubs, reserve replacement battery packs, and dispatch automated reroute alerts.</p>
+          </div>
+          <div class="flex items-center gap-gutter-sm shrink-0">
+            <button type="button" onclick="reserveAllPending()" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-dark-surface-container border border-cyan-pulse/40 text-dark-primary hover:bg-dark-surface-container-high font-label text-label-md cursor-pointer transition-colors">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">battery_charging_full</span>
+              Reserve All Pending
+            </button>
+          </div>
+        </div>
+
+        <!-- 4 KPI Cards -->
+        <section aria-label="Driver Protection Metrics" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-gutter-md">
+          <div class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-dark-on-surface-variant">Affected Riders</span>
+              <span class="material-symbols-outlined text-title-lg text-cyan-pulse" aria-hidden="true">electric_moped</span>
+            </div>
+            <p id="kpi-affected" class="font-headline text-headline-md text-dark-on-surface tabular-nums">6</p>
+            <p class="font-mono text-mono-sm text-dark-on-surface-variant">Across 3 impacted hubs</p>
+          </div>
+
+          <div class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-dark-on-surface-variant">Packs Reserved</span>
+              <span class="material-symbols-outlined text-title-lg text-teal-verified" aria-hidden="true">battery_full</span>
+            </div>
+            <p id="kpi-reserved" class="font-headline text-headline-md text-teal-verified tabular-nums">4 / 6</p>
+            <p class="font-mono text-mono-sm text-dark-on-surface-variant">Auto-locked 15 min hold</p>
+          </div>
+
+          <div class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-dark-on-surface-variant">Avg Reroute Delta</span>
+              <span class="material-symbols-outlined text-title-lg text-dark-secondary" aria-hidden="true">alt_route</span>
+            </div>
+            <p id="kpi-delta" class="font-headline text-headline-md text-dark-on-surface tabular-nums">+1.1 km</p>
+            <p class="font-mono text-mono-sm text-dark-on-surface-variant">~3.4 min added ride time</p>
+          </div>
+
+          <div class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-dark-on-surface-variant">Stranded Riders</span>
+              <span class="material-symbols-outlined text-title-lg text-success" aria-hidden="true">verified_user</span>
+            </div>
+            <p class="font-headline text-headline-md text-success tabular-nums">0</p>
+            <p class="font-mono text-mono-sm text-teal-verified">100% Protection SLA</p>
+          </div>
+        </section>
+
+        <!-- Filter Bar -->
+        <section aria-label="Queue Filters" class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-md flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+          <div class="flex flex-wrap items-center gap-gutter-xs" role="group" aria-label="Filter by protection status">
+            <button type="button" data-status="all" onclick="setStatusFilter(&#39;all&#39;)" class="status-pill px-gutter-sm py-gutter-xs rounded-full font-label text-label-md bg-dark-primary-container text-dark-on-primary-container cursor-pointer">All (6)</button>
+            <button type="button" data-status="Pack Reserved" onclick="setStatusFilter(&#39;Pack Reserved&#39;)" class="status-pill px-gutter-sm py-gutter-xs rounded-full font-label text-label-md bg-dark-surface-container-high text-dark-on-surface-variant hover:text-dark-on-surface cursor-pointer">Pack Reserved</button>
+            <button type="button" data-status="Notified" onclick="setStatusFilter(&#39;Notified&#39;)" class="status-pill px-gutter-sm py-gutter-xs rounded-full font-label text-label-md bg-dark-surface-container-high text-dark-on-surface-variant hover:text-dark-on-surface cursor-pointer">Notified</button>
+            <button type="button" data-status="En Route" onclick="setStatusFilter(&#39;En Route&#39;)" class="status-pill px-gutter-sm py-gutter-xs rounded-full font-label text-label-md bg-dark-surface-container-high text-dark-on-surface-variant hover:text-dark-on-surface cursor-pointer">En Route</button>
+            <button type="button" data-status="Needs Reserve" onclick="setStatusFilter(&#39;Needs Reserve&#39;)" class="status-pill px-gutter-sm py-gutter-xs rounded-full font-label text-label-md bg-dark-surface-container-high text-dark-on-surface-variant hover:text-dark-on-surface cursor-pointer">Needs Reserve</button>
+          </div>
+          <div class="flex items-center gap-gutter-sm">
+            <label for="hub-filter" class="font-label text-label-md text-dark-on-surface-variant whitespace-nowrap">Impacted Hub:</label>
+            <select id="hub-filter" onchange="applyFilters()" class="rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-sm py-gutter-xs font-body text-body-md text-dark-on-surface focus:border-cyan-pulse focus:ring-1 focus:ring-cyan-pulse">
+              <option value="all">All Impacted Hubs</option>
+              <option value="ST-402">ST-402 · Downtown Hub</option>
+              <option value="ST-209">ST-209 · Tech Park</option>
+              <option value="ST-514">ST-514 · Harbor Pier</option>
+            </select>
+          </div>
+        </section>
+
+        <!-- Main Grid: Queue + Alert Console -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+          <!-- Affected Riders Table -->
+          <section class="lg:col-span-8 rounded-md bg-dark-surface-container border border-dark-outline-variant overflow-hidden">
+            <div class="px-gutter-lg py-gutter-md border-b border-dark-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
+              <div>
+                <h2 class="font-headline text-title-lg text-dark-on-surface">Affected Riders Queue</h2>
+                <p class="font-body text-body-sm text-dark-on-surface-variant">Click any rider row to inspect telemetry and customize their reroute push alert.</p>
+              </div>
+              <span id="queue-summary" class="font-mono text-mono-sm text-cyan-pulse tabular-nums">Showing 6 of 6 · 0 Stranded</span>
+            </div>
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <thead class="bg-dark-surface-container-low border-b border-dark-outline-variant">
+                  <tr>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-dark-on-surface-variant">Rider &amp; SOC</th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-dark-on-surface-variant">Faulted Hub</th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-dark-on-surface-variant">Alternative Hub</th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-dark-on-surface-variant">Delta</th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-dark-on-surface-variant">Status</th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-dark-on-surface-variant text-right">Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="riders-tbody" class="divide-y divide-dark-outline-variant">
+                  <!-- Populated by JS -->
+                </tbody>
+              </table>
+            </div>
+            <div id="empty-state" class="p-gutter-xl text-center" hidden>
+              <span class="material-symbols-outlined text-headline-md text-dark-on-surface-variant mb-gutter-xs" aria-hidden="true">search_off</span>
+              <p class="font-title text-title-md text-dark-on-surface">No riders match the current filters</p>
+              <p class="font-body text-body-sm text-dark-on-surface-variant mb-gutter-md">Try clearing the search query or switching back to all statuses.</p>
+              <button type="button" onclick="resetFilters()" class="px-gutter-md py-gutter-xs rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface hover:border-cyan-pulse font-label text-label-md cursor-pointer">Reset Filters</button>
+            </div>
+          </section>
+
+          <!-- Right Console: Automated Reroute Alert + Activity -->
+          <div class="lg:col-span-4 flex flex-col gap-gutter-lg">
+            <section class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-mono-sm text-cyan-pulse">RIDER APP PUSH PREVIEW</span>
+                <span id="preview-rider-badge" class="px-gutter-sm py-0.5 rounded bg-dark-surface-container-high font-mono text-mono-sm text-dark-secondary tabular-nums">#R-8821</span>
+              </div>
+              <h2 class="font-headline text-title-md text-dark-on-surface">Automated Reroute Alert</h2>
+
+              <div class="flex flex-col gap-gutter-sm">
+                <div>
+                  <label for="alt-station-select" class="block font-label text-label-sm text-dark-on-surface-variant mb-gutter-xs">Assigned Alternative Station</label>
+                  <select id="alt-station-select" onchange="updateSelectedAlternative()" class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-sm py-gutter-xs font-body text-body-md text-dark-on-surface focus:border-cyan-pulse focus:ring-1 focus:ring-cyan-pulse">
+                    <option value="ST-305 · Civic Plaza|+0.9 km|+3 min">ST-305 · Civic Plaza (+0.9 km · 14 packs ready)</option>
+                    <option value="ST-118 · Midtown|+1.4 km|+4 min">ST-118 · Midtown (+1.4 km · 11 packs ready)</option>
+                    <option value="ST-610 · University Gate|+1.8 km|+5 min">ST-610 · University Gate (+1.8 km · 18 packs ready)</option>
+                    <option value="ST-224 · North Depot|+0.7 km|+2 min">ST-224 · North Depot (+0.7 km · 9 packs ready)</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="channel-select" class="block font-label text-label-sm text-dark-on-surface-variant mb-gutter-xs">Notification Channel</label>
+                  <select id="channel-select" onchange="renderPreview()" class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-sm py-gutter-xs font-body text-body-md text-dark-on-surface focus:border-cyan-pulse focus:ring-1 focus:ring-cyan-pulse">
+                    <option value="Push + In-App Navigation">Push + In-App Navigation</option>
+                    <option value="Push + SMS Fallback">Push + SMS Fallback</option>
+                    <option value="Priority Voice + Push">Priority Voice + Push</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Phone Notification Card -->
+              <div class="rounded-lg bg-dark-surface-container-lowest border border-cyan-pulse/40 p-gutter-md flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between">
+                  <span class="inline-flex items-center gap-gutter-xs font-label text-label-md text-cyan-pulse">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">bolt</span>
+                    VOLTRESCUE Rider Assist
+                  </span>
+                  <span id="preview-channel-tag" class="font-mono text-mono-sm text-dark-on-surface-variant">Push + In-App</span>
+                </div>
+                <p id="preview-message" class="font-body text-body-md text-dark-on-surface">
+                  ST-402 (Downtown Hub) is undergoing recovery. We reserved 2 charged batteries for Rider #R-8821 at <strong>ST-305 · Civic Plaza</strong> (+0.9 km away, +3 min ride).
+                </p>
+                <div class="pt-gutter-xs border-t border-dark-outline-variant flex items-center justify-between font-mono text-mono-sm text-teal-verified">
+                  <span id="preview-bay">Bay #B-04 Locked (15m)</span>
+                  <span id="preview-soc">14% SOC · 6.2 km range</span>
+                </div>
+              </div>
+
+              <div class="flex flex-col sm:flex-row lg:flex-col gap-gutter-sm">
+                <button type="button" onclick="sendDemoAlert()" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-dark-primary-container text-dark-on-primary-container hover:bg-dark-primary font-label text-label-lg cursor-pointer transition-colors">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+                  Send Demo Reroute Alert
+                </button>
+                <button type="button" id="preview-reserve-btn" onclick="reserveSelectedPack()" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface hover:border-cyan-pulse font-label text-label-md cursor-pointer transition-colors">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">lock</span>
+                  Reserve Pack at Alternative Hub
+                </button>
+              </div>
+            </section>
+
+            <!-- Recent Protection Activity -->
+            <section class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <h2 class="font-headline text-title-md text-dark-on-surface">Recent Protection Activity</h2>
+                <span class="font-mono text-mono-sm text-dark-on-surface-variant">DEMO LOG</span>
+              </div>
+              <ul id="activity-feed" class="flex flex-col gap-gutter-sm">
+                <!-- Populated by JS -->
+              </ul>
+            </section>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Rider Detail Modal -->
+  <div id="rider-modal" class="fixed inset-0 z-50 flex items-center justify-center p-gutter-md" hidden>
+    <div class="fixed inset-0 bg-dark-background/80 backdrop-blur-sm" onclick="closeRiderModal()"></div>
+    <div role="dialog" aria-modal="true" aria-labelledby="modal-rider-title" class="relative w-full max-w-lg rounded-lg bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md z-10 shadow-2xl">
+      <div class="flex items-start justify-between gap-gutter-md">
+        <div>
+          <span class="font-mono text-mono-sm text-cyan-pulse">RIDER TELEMETRY &amp; PROTECTION</span>
+          <h3 id="modal-rider-title" class="font-headline text-title-lg text-dark-on-surface">Rider #R-8821</h3>
+        </div>
+        <button type="button" onclick="closeRiderModal()" aria-label="Close modal" class="p-gutter-xs rounded text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container-high cursor-pointer">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div id="modal-rider-body" class="grid grid-cols-2 gap-gutter-md">
+        <!-- Populated by JS -->
+      </div>
+      <div class="pt-gutter-sm border-t border-dark-outline-variant flex items-center justify-end gap-gutter-sm">
+        <button type="button" onclick="closeRiderModal()" class="px-gutter-md py-gutter-xs rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface hover:border-cyan-pulse font-label text-label-md cursor-pointer">Close</button>
+        <button type="button" onclick="sendDemoAlert(); closeRiderModal();" class="px-gutter-md py-gutter-xs rounded bg-dark-primary-container text-dark-on-primary-container hover:bg-dark-primary font-label text-label-md cursor-pointer">Dispatch Reroute Alert</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" role="status" aria-live="polite" class="fixed bottom-gutter-lg right-gutter-lg z-50 max-w-sm rounded-md bg-dark-surface-container-high border border-cyan-pulse/50 px-gutter-md py-gutter-sm shadow-xl flex items-center gap-gutter-sm" hidden>
+    <span class="material-symbols-outlined text-title-lg text-cyan-pulse shrink-0" aria-hidden="true">check_circle</span>
+    <p id="toast-message" class="font-body text-body-md text-dark-on-surface"></p>
+  </div>
+
+  <script>
+    const riders = [
+      {
+        id: 'R-8821',
+        soc: 14,
+        rangeKm: '6.2 km',
+        faultedHub: 'ST-402',
+        faultedName: 'Downtown Hub',
+        alternative: 'ST-305 · Civic Plaza',
+        delta: '+0.9 km',
+        etaDelta: '+3 min',
+        packs: 2,
+        bay: 'Bay #B-04',
+        status: 'Pack Reserved',
+        scooterModel: 'VoltScoot S4 Pro',
+        lastPing: '18s ago'
+      },
+      {
+        id: 'R-7104',
+        soc: 19,
+        rangeKm: '8.4 km',
+        faultedHub: 'ST-402',
+        faultedName: 'Downtown Hub',
+        alternative: 'ST-118 · Midtown',
+        delta: '+1.4 km',
+        etaDelta: '+4 min',
+        packs: 1,
+        bay: 'Bay #A-11',
+        status: 'Notified',
+        scooterModel: 'VoltScoot Urban X',
+        lastPing: '32s ago'
+      },
+      {
+        id: 'R-5490',
+        soc: 11,
+        rangeKm: '4.8 km',
+        faultedHub: 'ST-209',
+        faultedName: 'Tech Park',
+        alternative: 'ST-224 · North Depot',
+        delta: '+0.7 km',
+        etaDelta: '+2 min',
+        packs: 2,
+        bay: 'Bay #C-02',
+        status: 'Needs Reserve',
+        scooterModel: 'VoltScoot S4 Pro',
+        lastPing: '9s ago'
+      },
+      {
+        id: 'R-6318',
+        soc: 22,
+        rangeKm: '9.8 km',
+        faultedHub: 'ST-209',
+        faultedName: 'Tech Park',
+        alternative: 'ST-610 · University Gate',
+        delta: '+1.8 km',
+        etaDelta: '+5 min',
+        packs: 1,
+        bay: 'Bay #B-09',
+        status: 'En Route',
+        scooterModel: 'VoltScoot Cargo',
+        lastPing: '45s ago'
+      },
+      {
+        id: 'R-9042',
+        soc: 16,
+        rangeKm: '7.1 km',
+        faultedHub: 'ST-514',
+        faultedName: 'Harbor Pier',
+        alternative: 'ST-305 · Civic Plaza',
+        delta: '+1.1 km',
+        etaDelta: '+3 min',
+        packs: 1,
+        bay: 'Bay #A-06',
+        status: 'Pack Reserved',
+        scooterModel: 'VoltScoot Urban X',
+        lastPing: '1m ago'
+      },
+      {
+        id: 'R-4412',
+        soc: 13,
+        rangeKm: '5.5 km',
+        faultedHub: 'ST-514',
+        faultedName: 'Harbor Pier',
+        alternative: 'ST-118 · Midtown',
+        delta: '+0.8 km',
+        etaDelta: '+2 min',
+        packs: 2,
+        bay: 'Pending Lock',
+        status: 'Needs Reserve',
+        scooterModel: 'VoltScoot S4 Pro',
+        lastPing: '21s ago'
+      }
+    ];
+
+    const activityLog = [
+      { time: 'Just now', text: 'Auto-locked Bay #B-04 (2 packs) at ST-305 for Rider #R-8821.', type: 'success' },
+      { time: '2m ago', text: 'Reroute push acknowledged by Rider #R-6318 (heading to ST-610).', type: 'info' },
+      { time: '4m ago', text: 'ST-402 fault detected; 2 approaching riders flagged for protection.', type: 'warning' }
+    ];
+
+    let selectedRiderId = 'R-8821';
+    let currentStatusFilter = 'all';
+    let toastTimer = null;
+
+    function toggleSidebar() {
+      const sb = document.getElementById('app-sidebar');
+      const labels = sb.querySelectorAll('.sidebar-label');
+      const collapsed = sb.classList.contains('w-20');
+      sb.classList.toggle('w-64', collapsed);
+      sb.classList.toggle('w-20', !collapsed);
+      labels.forEach(el => el.classList.toggle('hidden', !collapsed));
+    }
+
+    function openMobileNav() {
+      document.getElementById('mobile-nav-drawer').hidden = false;
+    }
+
+    function closeMobileNav() {
+      document.getElementById('mobile-nav-drawer').hidden = true;
+    }
+
+    function getStatusBadgeClass(status) {
+      switch (status) {
+        case 'Pack Reserved':
+          return 'bg-success-container text-on-success-container';
+        case 'Notified':
+          return 'bg-dark-secondary-container text-dark-on-secondary-container';
+        case 'En Route':
+          return 'bg-cyan-pulse/15 text-cyan-pulse border border-cyan-pulse/40';
+        case 'Needs Reserve':
+          return 'bg-warning-container text-on-warning-container';
+        default:
+          return 'bg-dark-surface-container-high text-dark-on-surface-variant';
+      }
+    }
+
+    function setStatusFilter(status) {
+      currentStatusFilter = status;
+      document.querySelectorAll('.status-pill').forEach(btn => {
+        const active = btn.dataset.status === status;
+        btn.className = active
+          ? 'status-pill px-gutter-sm py-gutter-xs rounded-full font-label text-label-md bg-dark-primary-container text-dark-on-primary-container cursor-pointer'
+          : 'status-pill px-gutter-sm py-gutter-xs rounded-full font-label text-label-md bg-dark-surface-container-high text-dark-on-surface-variant hover:text-dark-on-surface cursor-pointer';
+      });
+      applyFilters();
+    }
+
+    function resetFilters() {
+      document.getElementById('rider-search').value = '';
+      document.getElementById('hub-filter').value = 'all';
+      setStatusFilter('all');
+    }
+
+    function getFilteredRiders() {
+      const query = (document.getElementById('rider-search').value || '').trim().toLowerCase();
+      const hub = document.getElementById('hub-filter').value;
+      return riders.filter(r => {
+        const matchesStatus = currentStatusFilter === 'all' || r.status === currentStatusFilter;
+        const matchesHub = hub === 'all' || r.faultedHub === hub;
+        const haystack = `${r.id} ${r.faultedHub} ${r.faultedName} ${r.alternative} ${r.status}`.toLowerCase();
+        const matchesQuery = !query || haystack.includes(query);
+        return matchesStatus && matchesHub && matchesQuery;
+      });
+    }
+
+    function applyFilters() {
+      const filtered = getFilteredRiders();
+      const tbody = document.getElementById('riders-tbody');
+      const empty = document.getElementById('empty-state');
+      const summary = document.getElementById('queue-summary');
+
+      summary.textContent = `Showing ${filtered.length} of ${riders.length} · 0 Stranded`;
+
+      if (filtered.length === 0) {
+        tbody.innerHTML = '';
+        empty.hidden = false;
+      } else {
+        empty.hidden = true;
+        tbody.innerHTML = filtered.map(r => {
+          const isSelected = r.id === selectedRiderId;
+          const rowClass = isSelected
+            ? 'bg-dark-surface-container-high/90 border-l-2 border-l-cyan-pulse cursor-pointer'
+            : 'hover:bg-dark-surface-container-high cursor-pointer transition-colors';
+          const socColor = r.soc <= 15 ? 'text-dark-error' : 'text-warning';
+          const actionBtn = r.status === 'Needs Reserve'
+            ? `<button type="button" onclick="event.stopPropagation(); reservePack('${r.id}')" class="px-gutter-sm py-1 rounded bg-dark-primary-container text-dark-on-primary-container hover:bg-dark-primary font-label text-label-sm cursor-pointer">Reserve Pack</button>`
+            : `<button type="button" onclick="event.stopPropagation(); openRiderModal('${r.id}')" class="px-gutter-sm py-1 rounded bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface hover:border-cyan-pulse font-label text-label-sm cursor-pointer">Details</button>`;
+
+          return `
+            <tr onclick="selectRider('${r.id}')" class="${rowClass}">
+              <td class="px-gutter-md py-gutter-sm">
+                <div class="font-body text-body-md text-dark-on-surface font-semibold">Rider #${r.id}</div>
+                <div class="font-mono text-mono-sm ${socColor} tabular-nums">${r.soc}% SOC · ${r.rangeKm}</div>
+              </td>
+              <td class="px-gutter-md py-gutter-sm">
+                <div class="font-mono text-mono-md text-dark-error">${r.faultedHub}</div>
+                <div class="font-body text-body-sm text-dark-on-surface-variant">${r.faultedName}</div>
+              </td>
+              <td class="px-gutter-md py-gutter-sm">
+                <div class="font-mono text-mono-md text-teal-verified">${r.alternative}</div>
+                <div class="font-mono text-mono-sm text-dark-on-surface-variant">${r.packs} pack${r.packs > 1 ? 's' : ''} · ${r.bay}</div>
+              </td>
+              <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-dark-on-surface-variant tabular-nums">
+                <div>${r.delta}</div>
+                <div class="text-mono-sm">${r.etaDelta}</div>
+              </td>
+              <td class="px-gutter-md py-gutter-sm">
+                <span class="inline-block px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm whitespace-nowrap ${getStatusBadgeClass(r.status)}">${r.status}</span>
+              </td>
+              <td class="px-gutter-md py-gutter-sm text-right whitespace-nowrap">
+                ${actionBtn}
+              </td>
+            </tr>
+          `;
+        }).join('');
+      }
+
+      updateKPIs();
+    }
+
+    function updateKPIs() {
+      const reservedCount = riders.filter(r => r.status !== 'Needs Reserve').length;
+      document.getElementById('kpi-affected').textContent = String(riders.length);
+      document.getElementById('kpi-reserved').textContent = `${reservedCount} / ${riders.length}`;
+    }
+
+    function selectRider(id) {
+      selectedRiderId = id;
+      const rider = riders.find(r => r.id === id);
+      if (!rider) return;
+
+      const select = document.getElementById('alt-station-select');
+      for (let i = 0; i < select.options.length; i++) {
+        if (select.options[i].value.startsWith(rider.alternative)) {
+          select.selectedIndex = i;
+          break;
+        }
+      }
+
+      applyFilters();
+      renderPreview();
+    }
+
+    function updateSelectedAlternative() {
+      const rider = riders.find(r => r.id === selectedRiderId);
+      if (!rider) return;
+      const [station, delta, etaDelta] = document.getElementById('alt-station-select').value.split('|');
+      rider.alternative = station;
+      rider.delta = delta;
+      rider.etaDelta = etaDelta;
+      applyFilters();
+      renderPreview();
+      showToast(`Updated alternative hub for Rider #${rider.id} to ${station}.`);
+    }
+
+    function renderPreview() {
+      const rider = riders.find(r => r.id === selectedRiderId) || riders[0];
+      const channel = document.getElementById('channel-select').value;
+      document.getElementById('preview-rider-badge').textContent = `#${rider.id}`;
+      document.getElementById('preview-channel-tag').textContent = channel.split(' ')[0] + ' Active';
+      document.getElementById('preview-message').innerHTML =
+        `${rider.faultedHub} (${rider.faultedName}) is undergoing recovery. We reserved ${rider.packs} charged batter${rider.packs > 1 ? 'ies' : 'y'} for Rider #${rider.id} at <strong>${rider.alternative}</strong> (${rider.delta} away, ${rider.etaDelta} ride).`;
+      document.getElementById('preview-bay').textContent = `${rider.bay} ${rider.status === 'Needs Reserve' ? '(Pending)' : 'Locked (15m)'}`;
+      document.getElementById('preview-soc').textContent = `${rider.soc}% SOC · ${rider.rangeKm} range`;
+
+      const reserveBtn = document.getElementById('preview-reserve-btn');
+      if (rider.status === 'Needs Reserve') {
+        reserveBtn.disabled = false;
+        reserveBtn.classList.remove('opacity-50');
+      } else {
+        reserveBtn.disabled = false;
+        reserveBtn.classList.remove('opacity-50');
+      }
+    }
+
+    function reservePack(id) {
+      const rider = riders.find(r => r.id === id);
+      if (!rider) return;
+      rider.status = 'Pack Reserved';
+      if (rider.bay === 'Pending Lock') {
+        rider.bay = 'Bay #A-08';
+      }
+      addActivity(`Locked ${rider.bay} (${rider.packs} packs) at ${rider.alternative.split(' · ')[0]} for Rider #${rider.id}.`, 'success');
+      applyFilters();
+      renderPreview();
+      showToast(`Reserved ${rider.packs} pack(s) at ${rider.alternative} for Rider #${rider.id}.`);
+    }
+
+    function reserveSelectedPack() {
+      reservePack(selectedRiderId);
+    }
+
+    function reserveAllPending() {
+      const pending = riders.filter(r => r.status === 'Needs Reserve');
+      if (pending.length === 0) {
+        showToast('All affected riders already have reserved battery packs.');
+        return;
+      }
+      pending.forEach(r => {
+        r.status = 'Pack Reserved';
+        if (r.bay === 'Pending Lock') r.bay = 'Bay #A-08';
+      });
+      addActivity(`Bulk-reserved battery packs for ${pending.length} pending rider(s).`, 'success');
+      applyFilters();
+      renderPreview();
+      showToast(`Reserved packs for ${pending.length} pending rider(s).`);
+    }
+
+    function sendDemoAlert() {
+      const rider = riders.find(r => r.id === selectedRiderId);
+      if (!rider) return;
+      const channel = document.getElementById('channel-select').value;
+      if (rider.status === 'Needs Reserve') {
+        rider.status = 'Pack Reserved';
+        if (rider.bay === 'Pending Lock') rider.bay = 'Bay #A-08';
+      } else if (rider.status === 'Pack Reserved') {
+        rider.status = 'Notified';
+      }
+      addActivity(`Sent ${channel} alert to Rider #${rider.id} → ${rider.alternative}.`, 'info');
+      applyFilters();
+      renderPreview();
+      showToast(`Demo ${channel} alert dispatched to Rider #${rider.id}.`);
+    }
+
+    function addActivity(text, type) {
+      activityLog.unshift({ time: 'Just now', text, type });
+      if (activityLog.length > 5) activityLog.pop();
+      renderActivityFeed();
+    }
+
+    function renderActivityFeed() {
+      const feed = document.getElementById('activity-feed');
+      feed.innerHTML = activityLog.map(item => {
+        const dotColor = item.type === 'success'
+          ? 'bg-teal-verified'
+          : item.type === 'warning'
+            ? 'bg-warning'
+            : 'bg-cyan-pulse';
+        return `
+          <li class="flex items-center gap-gutter-sm p-gutter-sm rounded bg-dark-surface-container-low border border-dark-outline-variant/60">
+            <span class="w-2 h-2 rounded-full ${dotColor} shrink-0" aria-hidden="true"></span>
+            <div class="min-w-0 flex-1">
+              <p class="font-body text-body-sm text-dark-on-surface">${item.text}</p>
+              <span class="font-mono text-mono-sm text-dark-on-surface-variant">${item.time}</span>
+            </div>
+          </li>
+        `;
+      }).join('');
+    }
+
+    function openRiderModal(id) {
+      const rider = riders.find(r => r.id === id);
+      if (!rider) return;
+      selectedRiderId = id;
+      document.getElementById('modal-rider-title').textContent = `Rider #${rider.id} · ${rider.scooterModel}`;
+      document.getElementById('modal-rider-body').innerHTML = `
+        <div class="p-gutter-sm rounded bg-dark-surface-container-low border border-dark-outline-variant">
+          <p class="font-label text-label-sm text-dark-on-surface-variant">Battery SOC &amp; Range</p>
+          <p class="font-mono text-mono-md text-dark-on-surface tabular-nums">${rider.soc}% · ${rider.rangeKm}</p>
+        </div>
+        <div class="p-gutter-sm rounded bg-dark-surface-container-low border border-dark-outline-variant">
+          <p class="font-label text-label-sm text-dark-on-surface-variant">Last Telemetry Ping</p>
+          <p class="font-mono text-mono-md text-cyan-pulse tabular-nums">${rider.lastPing}</p>
+        </div>
+        <div class="p-gutter-sm rounded bg-dark-surface-container-low border border-dark-outline-variant">
+          <p class="font-label text-label-sm text-dark-on-surface-variant">Faulted Hub</p>
+          <p class="font-mono text-mono-md text-dark-error">${rider.faultedHub} · ${rider.faultedName}</p>
+        </div>
+        <div class="p-gutter-sm rounded bg-dark-surface-container-low border border-dark-outline-variant">
+          <p class="font-label text-label-sm text-dark-on-surface-variant">Assigned Alternative</p>
+          <p class="font-mono text-mono-md text-teal-verified">${rider.alternative}</p>
+        </div>
+        <div class="p-gutter-sm rounded bg-dark-surface-container-low border border-dark-outline-variant">
+          <p class="font-label text-label-sm text-dark-on-surface-variant">Reserved Bay</p>
+          <p class="font-mono text-mono-md text-dark-on-surface">${rider.bay} (${rider.packs} packs)</p>
+        </div>
+        <div class="p-gutter-sm rounded bg-dark-surface-container-low border border-dark-outline-variant">
+          <p class="font-label text-label-sm text-dark-on-surface-variant">Protection Status</p>
+          <p class="font-label text-label-md text-dark-on-surface">${rider.status}</p>
+        </div>
+      `;
+      document.getElementById('rider-modal').hidden = false;
+    }
+
+    function closeRiderModal() {
+      document.getElementById('rider-modal').hidden = true;
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-message').textContent = msg;
+      toast.hidden = false;
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.hidden = true;
+      }, 3600);
+    }
+
+    // Initialize
+    applyFilters();
+    renderPreview();
+    renderActivityFeed();
+  </script>
+
+
+</body></html>

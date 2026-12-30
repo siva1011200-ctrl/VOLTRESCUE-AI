@@ -1,0 +1,685 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings — VOLTRESCUE AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="31afa6049bce6deb===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'cyan-pulse': '#00E5FF',
+        'neon-blue': '#3B82F6',
+        'teal-verified': '#14B8A6',
+        'success': '#10B981',
+        'on-success': '#022C22',
+        'success-container': '#064E3B',
+        'on-success-container': '#A7F3D0',
+        'warning': '#F59E0B',
+        'on-warning': '#451A03',
+        'warning-container': '#78350F',
+        'on-warning-container': '#FDE68A',
+        'info': '#38BDF8',
+        'on-info': '#082F49',
+        'light-primary': '#006875',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#00E5FF',
+        'light-on-primary-container': '#00626E',
+        'light-secondary': '#0058BE',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#2170E4',
+        'light-on-secondary-container': '#FEFCFF',
+        'light-tertiary': '#006B5F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#5CE6D2',
+        'light-on-tertiary-container': '#00655A',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9FF',
+        'light-on-background': '#171C25',
+        'light-surface': '#F9F9FF',
+        'light-surface-dim': '#D6D9E7',
+        'light-surface-bright': '#F9F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F3FF',
+        'light-surface-container': '#EAEDFB',
+        'light-surface-container-high': '#E5E8F5',
+        'light-surface-container-highest': '#DFE2F0',
+        'light-on-surface': '#171C25',
+        'light-surface-variant': '#D6E5E9',
+        'light-on-surface-variant': '#3B494C',
+        'light-outline': '#6B7A7D',
+        'light-outline-variant': '#BAC9CC',
+        'light-inverse-surface': '#2C303B',
+        'light-inverse-on-surface': '#EDF0FE',
+        'light-inverse-primary': '#00DAF3',
+        'dark-primary': '#C3F5FF',
+        'dark-on-primary': '#00363D',
+        'dark-primary-container': '#00E5FF',
+        'dark-on-primary-container': '#00363D',
+        'dark-secondary': '#ADC6FF',
+        'dark-on-secondary': '#002E6A',
+        'dark-secondary-container': '#0566D9',
+        'dark-on-secondary-container': '#E6ECFF',
+        'dark-tertiary': '#9AFFEE',
+        'dark-on-tertiary': '#003731',
+        'dark-tertiary-container': '#5CE6D2',
+        'dark-on-tertiary-container': '#003731',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0A0E17',
+        'dark-on-background': '#DFE2F0',
+        'dark-surface': '#0F131D',
+        'dark-surface-dim': '#0A0E17',
+        'dark-surface-bright': '#262A34',
+        'dark-surface-container-lowest': '#070A12',
+        'dark-surface-container-low': '#141925',
+        'dark-surface-container': '#19202E',
+        'dark-surface-container-high': '#21293A',
+        'dark-surface-container-highest': '#2B3447',
+        'dark-on-surface': '#E6E9F5',
+        'dark-surface-variant': '#2B3648',
+        'dark-on-surface-variant': '#BAC9CC',
+        'dark-outline': '#7D8C96',
+        'dark-outline-variant': '#2B374A',
+        'dark-inverse-surface': '#DFE2F0',
+        'dark-inverse-on-surface': '#171C25',
+        'dark-inverse-primary': '#006875',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Geist"', 'sans-serif'],
+        'body': ['"Geist"', 'sans-serif'],
+        'label': ['"Geist"', 'sans-serif'],
+        'mono': ['"Geist Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-background text-dark-on-background font-body min-h-screen antialiased">
+  <div class="flex min-h-screen">
+    <!-- Desktop Sidebar -->
+    <aside id="app-sidebar" class="hidden lg:flex flex-col w-64 min-h-screen bg-dark-surface border-r border-dark-outline-variant shrink-0 transition-all duration-surface-enter">
+      <div class="h-16 px-gutter-md flex items-center justify-between border-b border-dark-outline-variant">
+        <a href="../landing/LandingPage.html" class="flex items-center gap-gutter-sm overflow-hidden">
+          <span class="w-8 h-8 rounded bg-dark-primary-container text-dark-on-primary-container flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">bolt</span>
+          </span>
+          <span class="sidebar-label font-headline text-title-md text-dark-on-surface whitespace-nowrap">VOLTRESCUE <span class="text-cyan-pulse">AI</span></span>
+        </a>
+      </div>
+      <nav aria-label="Dashboard Navigation" class="flex-1 p-gutter-sm flex flex-col gap-gutter-xs overflow-y-auto">
+        <a href="../landing/LandingPage.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">home</span>
+          <span class="sidebar-label font-label text-label-lg">Overview</span>
+        </a>
+        <a href="../command-center/CommandCenter.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">dashboard</span>
+          <span class="sidebar-label font-label text-label-lg">Command Center</span>
+        </a>
+        <a href="../fault-intelligence/FaultIntelligence.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">troubleshoot</span>
+          <span class="sidebar-label font-label text-label-lg">Fault Intelligence</span>
+        </a>
+        <a href="../station-network/StationNetwork.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">hub</span>
+          <span class="sidebar-label font-label text-label-lg">Station Network</span>
+        </a>
+        <a href="../ai-agent-control/AIAgentControlRoom.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">smart_toy</span>
+          <span class="sidebar-label font-label text-label-lg">AI Agent Control</span>
+        </a>
+        <a href="../technicians/TechnicianManagement.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">engineering</span>
+          <span class="sidebar-label font-label text-label-lg">Technicians</span>
+        </a>
+        <a href="../driver-impact/DriverImpact.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">electric_moped</span>
+          <span class="sidebar-label font-label text-label-lg">Driver Impact</span>
+        </a>
+        <a href="../analytics/Analytics.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">monitoring</span>
+          <span class="sidebar-label font-label text-label-lg">Analytics</span>
+        </a>
+        <a href="../incident-history/IncidentHistory.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">history</span>
+          <span class="sidebar-label font-label text-label-lg">Incident History</span>
+        </a>
+        <a href="Settings.html" aria-current="page" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded bg-dark-surface-container-high border border-cyan-pulse/40 text-dark-primary">
+          <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">settings</span>
+          <span class="sidebar-label font-label text-label-lg">Settings</span>
+        </a>
+      </nav>
+      <div class="p-gutter-sm border-t border-dark-outline-variant">
+        <button type="button" onclick="toggleSidebar()" class="w-full flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface cursor-pointer">
+          <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">left_panel_close</span>
+          <span class="sidebar-label font-label text-label-md">Collapse Sidebar</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-nav-drawer" class="fixed inset-0 z-50 lg:hidden" hidden>
+      <div class="fixed inset-0 bg-dark-background/80 backdrop-blur-sm" onclick="closeMobileNav()"></div>
+      <aside class="relative w-72 max-w-[85vw] min-h-screen bg-dark-surface border-r border-dark-outline-variant flex flex-col z-10">
+        <div class="h-16 px-gutter-md flex items-center justify-between border-b border-dark-outline-variant">
+          <a href="../landing/LandingPage.html" class="flex items-center gap-gutter-sm">
+            <span class="w-8 h-8 rounded bg-dark-primary-container text-dark-on-primary-container flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">bolt</span>
+            </span>
+            <span class="font-headline text-title-md text-dark-on-surface">VOLTRESCUE <span class="text-cyan-pulse">AI</span></span>
+          </a>
+          <button type="button" onclick="closeMobileNav()" aria-label="Close navigation menu" class="p-gutter-xs rounded text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container cursor-pointer">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <nav aria-label="Mobile Navigation" class="flex-1 p-gutter-sm flex flex-col gap-gutter-xs overflow-y-auto">
+          <a href="../landing/LandingPage.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface">
+            <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">home</span>
+            <span class="font-label text-label-lg">Overview</span>
+          </a>
+          <a href="../command-center/CommandCenter.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface">
+            <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">dashboard</span>
+            <span class="font-label text-label-lg">Command Center</span>
+          </a>
+          <a href="../fault-intelligence/FaultIntelligence.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface">
+            <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">troubleshoot</span>
+            <span class="font-label text-label-lg">Fault Intelligence</span>
+          </a>
+          <a href="../station-network/StationNetwork.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface">
+            <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">hub</span>
+            <span class="font-label text-label-lg">Station Network</span>
+          </a>
+          <a href="../ai-agent-control/AIAgentControlRoom.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface">
+            <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">smart_toy</span>
+            <span class="font-label text-label-lg">AI Agent Control</span>
+          </a>
+          <a href="../technicians/TechnicianManagement.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface">
+            <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">engineering</span>
+            <span class="font-label text-label-lg">Technicians</span>
+          </a>
+          <a href="../driver-impact/DriverImpact.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface">
+            <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">electric_moped</span>
+            <span class="font-label text-label-lg">Driver Impact</span>
+          </a>
+          <a href="../analytics/Analytics.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface">
+            <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">monitoring</span>
+            <span class="font-label text-label-lg">Analytics</span>
+          </a>
+          <a href="../incident-history/IncidentHistory.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface">
+            <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">history</span>
+            <span class="font-label text-label-lg">Incident History</span>
+          </a>
+          <a href="Settings.html" aria-current="page" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded bg-dark-surface-container-high border border-cyan-pulse/40 text-dark-primary">
+            <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">settings</span>
+            <span class="font-label text-label-lg">Settings</span>
+          </a>
+        </nav>
+      </aside>
+    </div>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <!-- Sticky Topbar -->
+      <header class="sticky top-0 z-30 h-16 bg-dark-surface/85 backdrop-blur-md border-b border-dark-outline-variant px-gutter-md md:px-gutter-lg flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm flex-1 max-w-md">
+          <button type="button" onclick="openMobileNav()" aria-label="Open navigation menu" class="lg:hidden p-gutter-xs rounded text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container cursor-pointer shrink-0">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+          <div class="relative flex items-center w-full">
+            <span class="material-symbols-outlined absolute left-gutter-md text-dark-on-surface-variant text-title-md pointer-events-none" aria-hidden="true">search</span>
+            <input id="settings-search" type="search" oninput="filterSettings()" placeholder="Search settings, thresholds, OCPP..." class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant pl-10 pr-gutter-md py-gutter-xs font-body text-body-md text-dark-on-surface placeholder:text-dark-outline focus:border-cyan-pulse focus:ring-1 focus:ring-cyan-pulse">
+          </div>
+        </div>
+        <div class="flex items-center gap-gutter-md">
+          <span id="config-status-pill" class="hidden sm:inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant font-mono text-mono-sm text-teal-verified">
+            <span class="w-2 h-2 rounded-full bg-teal-verified" aria-hidden="true"></span>
+            DEMO DATA · Synced
+          </span>
+          <div class="flex items-center gap-gutter-sm pl-gutter-sm border-l border-dark-outline-variant">
+            <div id="topbar-initials" class="w-8 h-8 rounded-full bg-dark-secondary-container text-dark-on-secondary-container flex items-center justify-center font-label text-label-md">EV</div>
+            <div class="hidden md:block">
+              <p id="topbar-name" class="font-label text-label-md text-dark-on-surface leading-tight">Elena Vance</p>
+              <p id="topbar-role" class="font-body text-body-sm text-dark-on-surface-variant leading-tight">NOC Lead</p>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="flex-1 p-gutter-md md:p-gutter-lg flex flex-col gap-gutter-lg max-w-5xl">
+        <!-- Header -->
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md">
+          <div>
+            <div class="flex items-center gap-gutter-sm mb-gutter-xs">
+              <span class="px-gutter-sm py-0.5 rounded-full bg-dark-surface-container border border-cyan-pulse/30 font-mono text-mono-sm text-cyan-pulse">WORKSPACE CONFIG</span>
+              <span class="font-mono text-mono-sm text-dark-on-surface-variant">Demo Preferences · Local Persistence</span>
+            </div>
+            <h1 class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface">Settings</h1>
+            <p class="font-body text-body-md text-dark-on-surface-variant">Configure operator profile, autonomous AI guardrails, alert channels, and OCPP telemetry polling.</p>
+          </div>
+          <div class="flex items-center gap-gutter-sm shrink-0">
+            <button type="button" onclick="resetDefaults()" class="px-gutter-md py-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface hover:border-cyan-pulse font-label text-label-md cursor-pointer">Reset Defaults</button>
+            <button type="button" onclick="saveConfig()" class="px-gutter-lg py-gutter-xs rounded bg-dark-primary-container text-dark-on-primary-container hover:bg-dark-primary font-label text-label-md cursor-pointer">Save Changes</button>
+          </div>
+        </div>
+
+        <!-- 1. Operator Profile -->
+        <section class="settings-card rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md" data-keywords="operator profile name role email region shift">
+          <div class="flex items-center justify-between border-b border-dark-outline-variant pb-gutter-sm">
+            <div>
+              <h2 class="font-headline text-title-lg text-dark-on-surface">Operator Profile</h2>
+              <p class="font-body text-body-sm text-dark-on-surface-variant">Identity and regional scope for NOC audit logs and escalations.</p>
+            </div>
+            <span class="material-symbols-outlined text-title-lg text-cyan-pulse" aria-hidden="true">badge</span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-dark-on-surface">Full Name</span>
+              <input id="cfg-name" type="text" value="Elena Vance" oninput="markDirty()" class="rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-dark-on-surface focus:border-cyan-pulse focus:ring-1 focus:ring-cyan-pulse">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-dark-on-surface">Role</span>
+              <input id="cfg-role" type="text" value="NOC Operations Lead" oninput="markDirty()" class="rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-dark-on-surface focus:border-cyan-pulse focus:ring-1 focus:ring-cyan-pulse">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-dark-on-surface">Alert Email</span>
+              <input id="cfg-email" type="email" value="elena.vance@voltrescue.ai" oninput="markDirty()" class="rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-gutter-sm font-mono text-mono-md text-dark-on-surface focus:border-cyan-pulse focus:ring-1 focus:ring-cyan-pulse">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-dark-on-surface">Active Region Scope</span>
+              <select id="cfg-region" onchange="markDirty()" class="rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-dark-on-surface focus:border-cyan-pulse focus:ring-1 focus:ring-cyan-pulse">
+                <option value="All Metro Hubs (48 Stations)">All Metro Hubs (48 Stations)</option>
+                <option value="Downtown Core (18 Stations)">Downtown Core (18 Stations)</option>
+                <option value="Midtown &amp; Tech Park (14 Stations)">Midtown &amp; Tech Park (14 Stations)</option>
+              </select>
+            </label>
+          </div>
+        </section>
+
+        <!-- 2. Autonomous AI & Guardrails -->
+        <section class="settings-card rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md" data-keywords="autonomous ai guardrails confidence threshold troubleshooting rider reroute radius pack">
+          <div class="flex items-center justify-between border-b border-dark-outline-variant pb-gutter-sm">
+            <div>
+              <h2 class="font-headline text-title-md md:text-title-lg text-dark-on-surface text-balance">Autonomous AI &amp; Guardrails</h2>
+              <p class="font-body text-body-sm text-dark-on-surface-variant">Control when AI agents can execute remote recovery steps and rider rerouting.</p>
+            </div>
+            <span class="material-symbols-outlined text-title-lg text-teal-verified" aria-hidden="true">smart_toy</span>
+          </div>
+
+          <label class="flex items-center justify-between gap-gutter-md py-gutter-xs cursor-pointer">
+            <div>
+              <p class="font-label text-label-md text-dark-on-surface">Auto-execute Safe Troubleshooting</p>
+              <p class="font-body text-body-sm text-dark-on-surface-variant">Allow Agent 03 to run low-voltage latch resets and OCPP reconnects above threshold.</p>
+            </div>
+            <input id="cfg-auto-exec" type="checkbox" checked onchange="markDirty()" class="rounded bg-dark-surface-container-lowest border-dark-outline-variant text-cyan-pulse focus:ring-cyan-pulse">
+          </label>
+
+          <label class="flex items-center justify-between gap-gutter-md py-gutter-xs cursor-pointer">
+            <div>
+              <p class="font-label text-label-md text-dark-on-surface">Automatic Rider Reroute Alerts</p>
+              <p class="font-body text-body-sm text-dark-on-surface-variant">Notify inbound riders within protection radius when a station enters Critical Fault.</p>
+            </div>
+            <input id="cfg-auto-reroute" type="checkbox" checked onchange="markDirty()" class="rounded bg-dark-surface-container-lowest border-dark-outline-variant text-cyan-pulse focus:ring-cyan-pulse">
+          </label>
+
+          <label class="flex items-center justify-between gap-gutter-md py-gutter-xs cursor-pointer">
+            <div>
+              <p class="font-label text-label-md text-dark-on-surface">Auto-Lock Replacement Battery Packs</p>
+              <p class="font-body text-body-sm text-dark-on-surface-variant">Hold charged bays for 15 minutes at nearby operational stations for rerouted riders.</p>
+            </div>
+            <input id="cfg-auto-pack" type="checkbox" checked onchange="markDirty()" class="rounded bg-dark-surface-container-lowest border-dark-outline-variant text-cyan-pulse focus:ring-cyan-pulse">
+          </label>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-xs border-t border-dark-outline-variant">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <label for="cfg-confidence" class="font-label text-label-md text-dark-on-surface">AI Confidence Threshold</label>
+                <span id="cfg-confidence-val" class="font-mono text-mono-md text-cyan-pulse tabular-nums">90%</span>
+              </div>
+              <input id="cfg-confidence" type="range" min="75" max="99" value="90" oninput="updateConfidenceLabel(); markDirty();" class="w-full accent-cyan-pulse cursor-pointer">
+              <p class="font-body text-body-sm text-dark-on-surface-variant">Minimum diagnostic confidence required before autonomous remote execution.</p>
+            </div>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-dark-on-surface">Rider Protection Radius</span>
+              <select id="cfg-radius" onchange="markDirty()" class="rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-gutter-sm font-mono text-mono-md text-dark-on-surface focus:border-cyan-pulse focus:ring-1 focus:ring-cyan-pulse">
+                <option value="1.5 km">1.5 km (Tight Urban)</option>
+                <option value="3.0 km" selected>3.0 km (Standard)</option>
+                <option value="5.0 km">5.0 km (Extended Metro)</option>
+              </select>
+            </label>
+          </div>
+        </section>
+
+        <!-- 3. Notifications & Escalation SLA -->
+        <section class="settings-card rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md" data-keywords="notifications escalation sla alert channel pagerduty slack webhook">
+          <div class="flex items-center justify-between border-b border-dark-outline-variant pb-gutter-sm">
+            <div>
+              <h2 class="font-headline text-title-md md:text-title-lg text-dark-on-surface text-balance">Alert Channels &amp; Escalation SLA</h2>
+              <p class="font-body text-body-sm text-dark-on-surface-variant">Routing rules for critical fault alerts and field technician dispatch.</p>
+            </div>
+            <span class="material-symbols-outlined text-title-lg text-dark-secondary" aria-hidden="true">notifications_active</span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-dark-on-surface">Primary NOC Alert Channel</span>
+              <select id="cfg-channel" onchange="markDirty()" class="rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-dark-on-surface focus:border-cyan-pulse focus:ring-1 focus:ring-cyan-pulse">
+                <option value="In-App + PagerDuty">In-App + PagerDuty</option>
+                <option value="In-App + Slack #noc-alerts">In-App + Slack #noc-alerts</option>
+                <option value="SMS + Voice Fallback">SMS + Voice Fallback</option>
+              </select>
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-dark-on-surface">Critical Escalation SLA</span>
+              <select id="cfg-sla" onchange="markDirty()" class="rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-gutter-sm font-mono text-mono-md text-dark-on-surface focus:border-cyan-pulse focus:ring-1 focus:ring-cyan-pulse">
+                <option value="5 min">5 min (Strict)</option>
+                <option value="10 min" selected>10 min (Standard)</option>
+                <option value="15 min">15 min (Relaxed)</option>
+              </select>
+            </label>
+          </div>
+          <div class="flex justify-end">
+            <button type="button" onclick="sendTestAlert()" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface hover:border-cyan-pulse font-label text-label-md cursor-pointer">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+              Send Test Alert
+            </button>
+          </div>
+        </section>
+
+        <!-- 4. System & OCPP Telemetry -->
+        <section class="settings-card rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md" data-keywords="system display density ocpp heartbeat polling retention telemetry">
+          <div class="flex items-center justify-between border-b border-dark-outline-variant pb-gutter-sm">
+            <div>
+              <h2 class="font-headline text-title-lg text-dark-on-surface">OCPP Telemetry &amp; Display</h2>
+              <p class="font-body text-body-sm text-dark-on-surface-variant">Polling cadence, NOC console density, and audit log retention.</p>
+            </div>
+            <span class="material-symbols-outlined text-title-lg text-cyan-pulse" aria-hidden="true">tune</span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-dark-on-surface">OCPP Heartbeat Interval</span>
+              <select id="cfg-ocpp" onchange="markDirty()" class="rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-gutter-sm font-mono text-mono-md text-dark-on-surface focus:border-cyan-pulse focus:ring-1 focus:ring-cyan-pulse">
+                <option value="30s">30 seconds (Standard)</option>
+                <option value="15s">15 seconds (High Precision)</option>
+                <option value="10s">10 seconds (Diagnostic)</option>
+              </select>
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-dark-on-surface">Display Density</span>
+              <select id="cfg-density" onchange="markDirty()" class="rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-dark-on-surface focus:border-cyan-pulse focus:ring-1 focus:ring-cyan-pulse">
+                <option value="Comfortable">Comfortable (Default)</option>
+                <option value="Compact NOC">Compact NOC</option>
+              </select>
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-dark-on-surface">Audit Retention</span>
+              <select id="cfg-retention" onchange="markDirty()" class="rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-gutter-sm font-mono text-mono-md text-dark-on-surface focus:border-cyan-pulse focus:ring-1 focus:ring-cyan-pulse">
+                <option value="30d">30 Days</option>
+                <option value="90d" selected>90 Days</option>
+                <option value="365d">365 Days</option>
+              </select>
+            </label>
+          </div>
+          <div class="flex flex-wrap items-center justify-end gap-gutter-sm pt-gutter-sm border-t border-dark-outline-variant">
+            <button type="button" onclick="resetDefaults()" class="px-gutter-md py-gutter-sm rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface hover:border-cyan-pulse font-label text-label-md cursor-pointer">Reset to Defaults</button>
+            <button type="button" onclick="saveConfig()" class="px-gutter-lg py-gutter-sm rounded bg-dark-primary-container text-dark-on-primary-container hover:bg-dark-primary font-label text-label-lg cursor-pointer">Save Configuration</button>
+          </div>
+        </section>
+
+        <div id="settings-empty" class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-xl text-center" hidden>
+          <span class="material-symbols-outlined text-headline-md text-dark-on-surface-variant mb-gutter-xs" aria-hidden="true">search_off</span>
+          <p class="font-title text-title-md text-dark-on-surface">No settings match your search</p>
+          <p class="font-body text-body-sm text-dark-on-surface-variant mb-gutter-md">Try searching for &#34;OCPP&#34;, &#34;confidence&#34;, &#34;SLA&#34;, or &#34;profile&#34;.</p>
+          <button type="button" onclick="clearSearch()" class="px-gutter-md py-gutter-xs rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface hover:border-cyan-pulse font-label text-label-md cursor-pointer">Clear Search</button>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" role="status" aria-live="polite" class="fixed bottom-gutter-lg right-gutter-lg z-50 max-w-sm rounded-md bg-dark-surface-container-high border border-cyan-pulse/50 px-gutter-md py-gutter-sm shadow-xl flex items-center gap-gutter-sm" hidden>
+    <span class="material-symbols-outlined text-title-lg text-cyan-pulse shrink-0" aria-hidden="true">check_circle</span>
+    <p id="toast-message" class="font-body text-body-md text-dark-on-surface"></p>
+  </div>
+
+  <script>
+    const STORAGE_KEY = 'voltrescue_settings_v1';
+    const defaultConfig = {
+      name: 'Elena Vance',
+      role: 'NOC Operations Lead',
+      email: 'elena.vance@voltrescue.ai',
+      region: 'All Metro Hubs (48 Stations)',
+      autoExec: true,
+      autoReroute: true,
+      autoPack: true,
+      confidence: 90,
+      radius: '3.0 km',
+      channel: 'In-App + PagerDuty',
+      sla: '10 min',
+      ocpp: '30s',
+      density: 'Comfortable',
+      retention: '90d'
+    };
+
+    let toastTimer = null;
+
+    function toggleSidebar() {
+      const sb = document.getElementById('app-sidebar');
+      const labels = sb.querySelectorAll('.sidebar-label');
+      const collapsed = sb.classList.contains('w-20');
+      sb.classList.toggle('w-64', collapsed);
+      sb.classList.toggle('w-20', !collapsed);
+      labels.forEach(el => el.classList.toggle('hidden', !collapsed));
+    }
+
+    function openMobileNav() {
+      document.getElementById('mobile-nav-drawer').hidden = false;
+    }
+
+    function closeMobileNav() {
+      document.getElementById('mobile-nav-drawer').hidden = true;
+    }
+
+    function updateConfidenceLabel() {
+      const val = document.getElementById('cfg-confidence').value;
+      document.getElementById('cfg-confidence-val').textContent = `${val}%`;
+    }
+
+    function markDirty() {
+      const pill = document.getElementById('config-status-pill');
+      pill.className = 'hidden sm:inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-container border border-warning/50 font-mono text-mono-sm text-warning';
+      pill.innerHTML = '<span class="w-2 h-2 rounded-full bg-warning" aria-hidden="true"></span>DEMO DATA · Unsaved';
+    }
+
+    function markSynced() {
+      const pill = document.getElementById('config-status-pill');
+      pill.className = 'hidden sm:inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant font-mono text-mono-sm text-teal-verified';
+      pill.innerHTML = '<span class="w-2 h-2 rounded-full bg-teal-verified" aria-hidden="true"></span>DEMO DATA · Synced';
+    }
+
+    function syncTopbarProfile(name, role) {
+      const cleanName = (name || 'Elena Vance').trim();
+      const parts = cleanName.split(/\s+/).filter(Boolean);
+      const initials = parts.length >= 2
+        ? (parts[0][0] + parts[parts.length - 1][0]).toUpperCase()
+        : cleanName.slice(0, 2).toUpperCase();
+      document.getElementById('topbar-name').textContent = cleanName;
+      document.getElementById('topbar-role').textContent = (role || 'NOC Lead').trim();
+      document.getElementById('topbar-initials').textContent = initials || 'EV';
+    }
+
+    function readForm() {
+      return {
+        name: document.getElementById('cfg-name').value,
+        role: document.getElementById('cfg-role').value,
+        email: document.getElementById('cfg-email').value,
+        region: document.getElementById('cfg-region').value,
+        autoExec: document.getElementById('cfg-auto-exec').checked,
+        autoReroute: document.getElementById('cfg-auto-reroute').checked,
+        autoPack: document.getElementById('cfg-auto-pack').checked,
+        confidence: Number(document.getElementById('cfg-confidence').value),
+        radius: document.getElementById('cfg-radius').value,
+        channel: document.getElementById('cfg-channel').value,
+        sla: document.getElementById('cfg-sla').value,
+        ocpp: document.getElementById('cfg-ocpp').value,
+        density: document.getElementById('cfg-density').value,
+        retention: document.getElementById('cfg-retention').value
+      };
+    }
+
+    function applyForm(cfg) {
+      document.getElementById('cfg-name').value = cfg.name;
+      document.getElementById('cfg-role').value = cfg.role;
+      document.getElementById('cfg-email').value = cfg.email;
+      document.getElementById('cfg-region').value = cfg.region;
+      document.getElementById('cfg-auto-exec').checked = cfg.autoExec;
+      document.getElementById('cfg-auto-reroute').checked = cfg.autoReroute;
+      document.getElementById('cfg-auto-pack').checked = cfg.autoPack;
+      document.getElementById('cfg-confidence').value = cfg.confidence;
+      document.getElementById('cfg-radius').value = cfg.radius;
+      document.getElementById('cfg-channel').value = cfg.channel;
+      document.getElementById('cfg-sla').value = cfg.sla;
+      document.getElementById('cfg-ocpp').value = cfg.ocpp;
+      document.getElementById('cfg-density').value = cfg.density;
+      document.getElementById('cfg-retention').value = cfg.retention;
+      updateConfidenceLabel();
+      syncTopbarProfile(cfg.name, cfg.role);
+    }
+
+    function saveConfig() {
+      const cfg = readForm();
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(cfg));
+      } catch (e) {
+        // Ignore storage restrictions in sandboxed environments
+      }
+      syncTopbarProfile(cfg.name, cfg.role);
+      markSynced();
+      showToast('Demo configuration saved and applied to NOC profile.');
+    }
+
+    function resetDefaults() {
+      applyForm(defaultConfig);
+      try {
+        localStorage.removeItem(STORAGE_KEY);
+      } catch (e) {}
+      markSynced();
+      showToast('Settings restored to VOLTRESCUE AI defaults.');
+    }
+
+    function sendTestAlert() {
+      const channel = document.getElementById('cfg-channel').value;
+      const sla = document.getElementById('cfg-sla').value;
+      showToast(`Test alert dispatched via ${channel} (${sla} SLA).`);
+    }
+
+    function filterSettings() {
+      const q = (document.getElementById('settings-search').value || '').trim().toLowerCase();
+      let visibleCount = 0;
+      document.querySelectorAll('.settings-card').forEach(card => {
+        const text = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+        const match = !q || text.includes(q);
+        card.hidden = !match;
+        if (match) visibleCount++;
+      });
+      document.getElementById('settings-empty').hidden = visibleCount > 0;
+    }
+
+    function clearSearch() {
+      document.getElementById('settings-search').value = '';
+      filterSettings();
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-message').textContent = msg;
+      toast.hidden = false;
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.hidden = true;
+      }, 3400);
+    }
+
+    // Initialize from localStorage if available
+    (function init() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) {
+          applyForm({ ...defaultConfig, ...JSON.parse(saved) });
+          return;
+        }
+      } catch (e) {}
+      applyForm(defaultConfig);
+    })();
+  </script>
+
+
+</body></html>

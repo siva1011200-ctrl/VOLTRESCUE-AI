@@ -1,0 +1,6 @@
+{
+  "name": "VoltRescue AI",
+  "description": "Intelligent EV battery swap station monitoring, autonomous fault recovery, technician coordination, and rider protection command platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,435 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VOLTRESCUE AI — The Future of EV Station Recovery</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="31afa6049bce6deb===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'cyan-pulse': '#00E5FF',
+        'neon-blue': '#3B82F6',
+        'teal-verified': '#14B8A6',
+        'success': '#10B981',
+        'on-success': '#022C22',
+        'success-container': '#064E3B',
+        'on-success-container': '#A7F3D0',
+        'warning': '#F59E0B',
+        'on-warning': '#451A03',
+        'warning-container': '#78350F',
+        'on-warning-container': '#FDE68A',
+        'info': '#38BDF8',
+        'on-info': '#082F49',
+        'light-primary': '#006875',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#00E5FF',
+        'light-on-primary-container': '#00626E',
+        'light-secondary': '#0058BE',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#2170E4',
+        'light-on-secondary-container': '#FEFCFF',
+        'light-tertiary': '#006B5F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#5CE6D2',
+        'light-on-tertiary-container': '#00655A',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9FF',
+        'light-on-background': '#171C25',
+        'light-surface': '#F9F9FF',
+        'light-surface-dim': '#D6D9E7',
+        'light-surface-bright': '#F9F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F3FF',
+        'light-surface-container': '#EAEDFB',
+        'light-surface-container-high': '#E5E8F5',
+        'light-surface-container-highest': '#DFE2F0',
+        'light-on-surface': '#171C25',
+        'light-surface-variant': '#D6E5E9',
+        'light-on-surface-variant': '#3B494C',
+        'light-outline': '#6B7A7D',
+        'light-outline-variant': '#BAC9CC',
+        'light-inverse-surface': '#2C303B',
+        'light-inverse-on-surface': '#EDF0FE',
+        'light-inverse-primary': '#00DAF3',
+        'dark-primary': '#C3F5FF',
+        'dark-on-primary': '#00363D',
+        'dark-primary-container': '#00E5FF',
+        'dark-on-primary-container': '#00363D',
+        'dark-secondary': '#ADC6FF',
+        'dark-on-secondary': '#002E6A',
+        'dark-secondary-container': '#0566D9',
+        'dark-on-secondary-container': '#E6ECFF',
+        'dark-tertiary': '#9AFFEE',
+        'dark-on-tertiary': '#003731',
+        'dark-tertiary-container': '#5CE6D2',
+        'dark-on-tertiary-container': '#003731',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0A0E17',
+        'dark-on-background': '#DFE2F0',
+        'dark-surface': '#0F131D',
+        'dark-surface-dim': '#0A0E17',
+        'dark-surface-bright': '#262A34',
+        'dark-surface-container-lowest': '#070A12',
+        'dark-surface-container-low': '#141925',
+        'dark-surface-container': '#19202E',
+        'dark-surface-container-high': '#21293A',
+        'dark-surface-container-highest': '#2B3447',
+        'dark-on-surface': '#E6E9F5',
+        'dark-surface-variant': '#2B3648',
+        'dark-on-surface-variant': '#BAC9CC',
+        'dark-outline': '#7D8C96',
+        'dark-outline-variant': '#2B374A',
+        'dark-inverse-surface': '#DFE2F0',
+        'dark-inverse-on-surface': '#171C25',
+        'dark-inverse-primary': '#006875',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Geist"', 'sans-serif'],
+        'body': ['"Geist"', 'sans-serif'],
+        'label': ['"Geist"', 'sans-serif'],
+        'mono': ['"Geist Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) scale(1); }
+      50% { transform: translateY(-6px) scale(1.01); }
+    }
+    @keyframes energyPulse {
+      0%, 100% { opacity: 0.45; transform: translateX(-12%); }
+      50% { opacity: 1; transform: translateX(12%); }
+    }
+    @keyframes particleDrift {
+      0%, 100% { transform: translateY(0px); opacity: 0.25; }
+      50% { transform: translateY(-14px); opacity: 0.8; }
+    }
+    .hero-camera-motion { animation: floatSlow 7s ease-in-out infinite; }
+    .energy-stream { animation: energyPulse 3.2s ease-in-out infinite; }
+    .particle-dot { animation: particleDrift 4.5s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .hero-camera-motion, .energy-stream, .particle-dot { animation: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-dark-background text-dark-on-background font-body min-h-screen antialiased">
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-40 bg-dark-background/85 backdrop-blur-md border-b border-dark-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+      <a href="LandingPage.html" class="flex items-center gap-gutter-sm">
+        <span class="w-9 h-9 rounded bg-dark-primary-container text-dark-on-primary-container flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">bolt</span>
+        </span>
+        <span class="font-headline text-title-lg text-dark-on-surface tracking-tight">VOLTRESCUE <span class="text-cyan-pulse">AI</span></span>
+      </a>
+
+      <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-lg">
+        <a href="#workflow" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change">Workflow</a>
+        <a href="#capabilities" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change">Capabilities</a>
+        <a href="../station-network/StationNetwork.html" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change">Station Network</a>
+        <a href="../ai-agent-control/AIAgentControlRoom.html" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change">AI Agents</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <span class="hidden sm:inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant font-mono text-mono-sm text-dark-on-surface-variant">
+          <span class="w-2 h-2 rounded-full bg-teal-verified" aria-hidden="true"></span>
+          Demo Environment
+        </span>
+        <a href="../command-center/CommandCenter.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-dark-primary-container text-dark-on-primary-container hover:bg-dark-primary transition-colors duration-state-change">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Open Console</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden border-b border-dark-outline-variant bg-dark-surface-container-lowest">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg py-section lg:py-16 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <!-- Left Copy & CTAs -->
+        <div class="lg:col-span-6 flex flex-col gap-gutter-lg z-10">
+          <div class="inline-flex items-center gap-gutter-sm self-start px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant">
+            <span class="w-2 h-2 rounded-full bg-cyan-pulse" aria-hidden="true"></span>
+            <span class="font-mono text-mono-sm text-dark-primary tracking-wide">DETECT · DIAGNOSE · COORDINATE · RECOVER · VERIFY</span>
+          </div>
+
+          <h1 class="font-display text-display-lg-mobile md:text-display-lg text-dark-on-surface text-balance">
+            THE FUTURE OF EV STATION RECOVERY
+          </h1>
+
+          <p class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty">
+            An intelligent platform that detects station failures, diagnoses problems, coordinates technicians, protects drivers and verifies every recovery.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+            <a href="../command-center/CommandCenter.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-md rounded bg-dark-primary-container text-dark-on-primary-container hover:bg-dark-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">rocket_launch</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Explore Platform</span>
+            </a>
+            <a href="../station-network/StationNetwork.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-md rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface hover:border-cyan-pulse hover:text-dark-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">hub</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">View Network</span>
+            </a>
+          </div>
+
+          <!-- Trust / Telemetry Cue -->
+          <div class="grid grid-cols-3 gap-gutter-md pt-gutter-md border-t border-dark-outline-variant">
+            <div>
+              <p class="font-headline text-headline-md text-dark-primary tabular-nums">90s</p>
+              <p class="font-body text-body-sm text-dark-on-surface-variant">Heartbeat triage</p>
+            </div>
+            <div>
+              <p class="font-headline text-headline-md text-teal-verified tabular-nums">6 Agents</p>
+              <p class="font-body text-body-sm text-dark-on-surface-variant">Autonomous loop</p>
+            </div>
+            <div>
+              <p class="font-headline text-headline-md text-dark-secondary tabular-nums">14.2 min</p>
+              <p class="font-body text-body-sm text-dark-on-surface-variant">Demo mean recovery</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right 3D Electric Scooter Interactive Stage -->
+        <div class="lg:col-span-6 relative">
+          <div class="relative rounded-xl bg-dark-surface-container border border-dark-outline-variant overflow-hidden p-gutter-md">
+            <!-- Atmospheric particles (decorative, subtle) -->
+            <span class="particle-dot absolute top-8 left-12 w-1.5 h-1.5 rounded-full bg-cyan-pulse pointer-events-none" aria-hidden="true"></span>
+            <span class="particle-dot absolute top-20 right-16 w-1 h-1 rounded-full bg-teal-verified pointer-events-none" style="animation-delay: 1.4s;" aria-hidden="true"></span>
+            <span class="particle-dot absolute bottom-24 left-24 w-1.5 h-1.5 rounded-full bg-neon-blue pointer-events-none" style="animation-delay: 2.2s;" aria-hidden="true"></span>
+
+            <!-- Top HUD Bar inside 3D Stage -->
+            <div class="flex items-center justify-between gap-gutter-sm mb-gutter-sm">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-cyan-pulse text-title-md" aria-hidden="true">3d_rotation</span>
+                <span class="font-mono text-mono-sm text-dark-on-surface-variant">BAY-04 · 360° TELEMETRY STAGE</span>
+              </div>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+                Swap Ready · 96% SOC
+              </span>
+            </div>
+
+            <!-- 3D Scooter Visual Container -->
+            <div class="relative rounded-lg overflow-hidden border border-dark-outline-variant bg-dark-surface-container-lowest">
+              <img id="hero-scooter-img" src="https://lh3.googleusercontent.com/aida/ALJJyrAgT79wn3pOlA8EEo39QgAR25_yizRL4tSVyyGNrYvlGJeHppmICVCQU0YYsdA-ZEwZBz-7L5DebWLdbqiaFR3T06CcbHOom0dTUTCC5qji-vTeFAjFNlUoNfTUMevmfITqYrZSK5rEbByb5pVRMyNuL2nvwNykeRtt4iOkPNM3RzEdJfYiL8NfV-PYsKE0-JC3PHigzrXfzVMJDX9vAnEAXriPzWwB7-1P6Ve9SVaXiHlUPgeo3F8knN0DTln3kA" alt="3D electric scooter docked inside a futuristic cyan-lit EV battery swapping station" class="w-full h-72 sm:h-80 object-cover hero-camera-motion transition-transform duration-surface-enter" data-stitch-original-src="9c7a7afd248aaa06===../../images/hero_scooter_station.jpg">
+              <!-- Battery Energy Flow Bar Overlay -->
+              <div class="absolute bottom-0 inset-x-0 bg-dark-surface-container-lowest/90 backdrop-blur-md border-t border-dark-outline-variant px-gutter-md py-gutter-sm flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-mono-sm text-dark-primary">PACK A + PACK B ENERGY TRANSFER</span>
+                  <span id="stage-angle-readout" class="font-mono text-mono-sm text-teal-verified tabular-nums">48.2 V · 32.4°C · 0° FRONT BAY</span>
+                </div>
+                <div class="w-full h-1.5 rounded-full bg-dark-surface-container-high overflow-hidden">
+                  <div class="h-full w-2/3 rounded-full bg-cyan-pulse energy-stream"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Interactive 360° View Controls -->
+            <div class="mt-gutter-md flex flex-wrap items-center justify-between gap-gutter-sm">
+              <div class="flex flex-wrap items-center gap-gutter-xs" role="group" aria-label="3D View Angle">
+                <button type="button" onclick="setHeroAngle(&#39;0° FRONT BAY&#39;, &#39;scale(1) rotate(0deg)&#39;)" class="angle-btn px-gutter-sm py-gutter-xs rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-sm cursor-pointer">Front Bay</button>
+                <button type="button" onclick="setHeroAngle(&#39;90° SIDE PROFILE&#39;, &#39;scale(1.04) translateX(-8px)&#39;)" class="angle-btn px-gutter-sm py-gutter-xs rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface-variant hover:text-dark-primary font-label text-label-sm cursor-pointer">Side Profile</button>
+                <button type="button" onclick="setHeroAngle(&#39;180° BATTERY CORE&#39;, &#39;scale(1.08) translateY(-4px)&#39;)" class="angle-btn px-gutter-sm py-gutter-xs rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface-variant hover:text-dark-primary font-label text-label-sm cursor-pointer">Battery Core</button>
+                <button type="button" onclick="setHeroAngle(&#39;270° THERMAL SCAN&#39;, &#39;scale(1.05) translateX(8px)&#39;)" class="angle-btn px-gutter-sm py-gutter-xs rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface-variant hover:text-dark-primary font-label text-label-sm cursor-pointer">Thermal Scan</button>
+              </div>
+              <span class="font-mono text-mono-sm text-dark-on-surface-variant">Demo Visualization</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Network Metrics Strip -->
+    <section class="border-b border-dark-outline-variant bg-dark-surface">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg py-gutter-xl">
+        <div class="flex items-center justify-between mb-gutter-md">
+          <h2 class="font-headline text-title-lg text-dark-on-surface">Network Telemetry Snapshot</h2>
+          <span class="font-mono text-mono-sm text-dark-on-surface-variant">Simulated Demo Data</span>
+        </div>
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+          <article class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg h-full flex flex-col justify-between gap-gutter-xs">
+            <span class="font-label text-label-md text-dark-on-surface-variant">Connected Stations</span>
+            <p class="font-headline text-headline-lg text-dark-on-surface tabular-nums">412</p>
+            <span class="font-mono text-mono-sm text-teal-verified">394 operational · 95.6%</span>
+          </article>
+          <article class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg h-full flex flex-col justify-between gap-gutter-xs">
+            <span class="font-label text-label-md text-dark-on-surface-variant">Autonomous Recovery Rate</span>
+            <p class="font-headline text-headline-lg text-dark-primary tabular-nums">78.4%</p>
+            <span class="font-mono text-mono-sm text-dark-on-surface-variant">Resolved without truck roll</span>
+          </article>
+          <article class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg h-full flex flex-col justify-between gap-gutter-xs">
+            <span class="font-label text-label-md text-dark-on-surface-variant">Mean Recovery Time</span>
+            <p class="font-headline text-headline-lg text-dark-on-surface tabular-nums">14.2m</p>
+            <span class="font-mono text-mono-sm text-teal-verified">-38% vs manual OCPP triage</span>
+          </article>
+          <article class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg h-full flex flex-col justify-between gap-gutter-xs">
+            <span class="font-label text-label-md text-dark-on-surface-variant">Drivers Protected</span>
+            <p class="font-headline text-headline-lg text-dark-secondary tabular-nums">1,840</p>
+            <span class="font-mono text-mono-sm text-dark-on-surface-variant">Rerouted before arrival</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5-Stage Recovery Workflow -->
+    <section id="workflow" class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg py-section border-b border-dark-outline-variant">
+      <div class="max-w-2xl mb-gutter-xl">
+        <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface mb-gutter-sm">Closed-Loop Fault Recovery</h2>
+        <p class="font-body text-body-lg text-dark-on-surface-variant">Every station anomaly moves through five deterministic stages from initial OCPP heartbeat loss to verified bay restoration.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-5 gap-gutter-md items-stretch">
+        <article class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg h-full flex flex-col gap-gutter-sm">
+          <span class="material-symbols-outlined text-cyan-pulse text-headline-md" aria-hidden="true">sensors</span>
+          <h3 class="font-headline text-title-md text-dark-on-surface">1. Detect</h3>
+          <p class="font-body text-body-sm text-dark-on-surface-variant">Flags missed 30s heartbeats, thermal spikes, and bay lock timeouts in real time.</p>
+        </article>
+        <article class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg h-full flex flex-col gap-gutter-sm">
+          <span class="material-symbols-outlined text-neon-blue text-headline-md" aria-hidden="true">psychology</span>
+          <h3 class="font-headline text-title-md text-dark-on-surface">2. Diagnose</h3>
+          <p class="font-body text-body-sm text-dark-on-surface-variant">Correlates OCPP-2.0.1 error codes and voltage curves with confidence scoring.</p>
+        </article>
+        <article class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg h-full flex flex-col gap-gutter-sm">
+          <span class="material-symbols-outlined text-teal-verified text-headline-md" aria-hidden="true">engineering</span>
+          <h3 class="font-headline text-title-md text-dark-on-surface">3. Coordinate</h3>
+          <p class="font-body text-body-sm text-dark-on-surface-variant">Routes the nearest certified technician with exact part manifest and ETA.</p>
+        </article>
+        <article class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg h-full flex flex-col gap-gutter-sm">
+          <span class="material-symbols-outlined text-cyan-pulse text-headline-md" aria-hidden="true">electric_moped</span>
+          <h3 class="font-headline text-title-md text-dark-on-surface">4. Recover</h3>
+          <p class="font-body text-body-sm text-dark-on-surface-variant">Executes safe remote power cycles while rerouting nearby riders to open bays.</p>
+        </article>
+        <article class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg h-full flex flex-col gap-gutter-sm">
+          <span class="material-symbols-outlined text-success text-headline-md" aria-hidden="true">verified</span>
+          <h3 class="font-headline text-title-md text-dark-on-surface">5. Verify</h3>
+          <p class="font-body text-body-sm text-dark-on-surface-variant">Confirms SOC charging stability and bay latch health before reopening.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Core Platform Capabilities -->
+    <section id="capabilities" class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg py-section">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg items-stretch">
+        <article class="rounded-lg bg-dark-surface-container border border-dark-outline-variant p-gutter-xl flex flex-col justify-between gap-gutter-md">
+          <div>
+            <span class="font-mono text-mono-sm text-cyan-pulse">MULTI-AGENT ORCHESTRATION</span>
+            <h3 class="font-headline text-headline-md text-dark-on-surface mt-gutter-xs mb-gutter-sm">Six Specialized AI Agents</h3>
+            <p class="font-body text-body-md text-dark-on-surface-variant">Inspect live reasoning logs, pause autonomous remediation, or run fault simulations in the AI Agent Control Room.</p>
+          </div>
+          <div>
+            <a href="../ai-agent-control/AIAgentControlRoom.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-dark-primary hover:underline">
+              <span>Launch Agent Control Room</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="rounded-lg bg-dark-surface-container border border-dark-outline-variant p-gutter-xl flex flex-col justify-between gap-gutter-md">
+          <div>
+            <span class="font-mono text-mono-sm text-teal-verified">RIDER PROTECTION</span>
+            <h3 class="font-headline text-headline-md text-dark-on-surface mt-gutter-xs mb-gutter-sm">Zero-Stranding Driver Rerouting</h3>
+            <p class="font-body text-body-md text-dark-on-surface-variant">Automatically notifies inbound EV scooter riders of bay outages and reserves charged packs at the nearest operational hub.</p>
+          </div>
+          <div>
+            <a href="../driver-impact/DriverImpact.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-dark-primary hover:underline">
+              <span>Inspect Driver Impact</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-dark-outline-variant bg-dark-surface-container-lowest">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg py-gutter-xl flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="font-headline text-title-md text-dark-on-surface">VOLTRESCUE <span class="text-cyan-pulse">AI</span></span>
+        <span class="font-body text-body-sm text-dark-on-surface-variant">· Detect. Diagnose. Coordinate. Recover. Verify.</span>
+      </div>
+      <p class="font-mono text-mono-sm text-dark-on-surface-variant">Demo Platform · Simulated EV Swap Telemetry</p>
+    </div>
+  </footer>
+
+  <script>
+    function setHeroAngle(label, transformValue) {
+      const img = document.getElementById('hero-scooter-img');
+      const readout = document.getElementById('stage-angle-readout');
+      if (img) img.style.transform = transformValue;
+      if (readout) readout.textContent = '48.2 V · 32.4°C · ' + label;
+    }
+  </script>
+
+
+</body></html>

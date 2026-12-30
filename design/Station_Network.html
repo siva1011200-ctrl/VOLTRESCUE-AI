@@ -1,0 +1,1202 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Station Network — VOLTRESCUE AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="31afa6049bce6deb===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'cyan-pulse': '#00E5FF',
+        'neon-blue': '#3B82F6',
+        'teal-verified': '#14B8A6',
+        'success': '#10B981',
+        'on-success': '#022C22',
+        'success-container': '#064E3B',
+        'on-success-container': '#A7F3D0',
+        'warning': '#F59E0B',
+        'on-warning': '#451A03',
+        'warning-container': '#78350F',
+        'on-warning-container': '#FDE68A',
+        'info': '#38BDF8',
+        'on-info': '#082F49',
+        'light-primary': '#006875',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#00E5FF',
+        'light-on-primary-container': '#00626E',
+        'light-secondary': '#0058BE',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#2170E4',
+        'light-on-secondary-container': '#FEFCFF',
+        'light-tertiary': '#006B5F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#5CE6D2',
+        'light-on-tertiary-container': '#00655A',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9FF',
+        'light-on-background': '#171C25',
+        'light-surface': '#F9F9FF',
+        'light-surface-dim': '#D6D9E7',
+        'light-surface-bright': '#F9F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F3FF',
+        'light-surface-container': '#EAEDFB',
+        'light-surface-container-high': '#E5E8F5',
+        'light-surface-container-highest': '#DFE2F0',
+        'light-on-surface': '#171C25',
+        'light-surface-variant': '#D6E5E9',
+        'light-on-surface-variant': '#3B494C',
+        'light-outline': '#6B7A7D',
+        'light-outline-variant': '#BAC9CC',
+        'light-inverse-surface': '#2C303B',
+        'light-inverse-on-surface': '#EDF0FE',
+        'light-inverse-primary': '#00DAF3',
+        'dark-primary': '#C3F5FF',
+        'dark-on-primary': '#00363D',
+        'dark-primary-container': '#00E5FF',
+        'dark-on-primary-container': '#00363D',
+        'dark-secondary': '#ADC6FF',
+        'dark-on-secondary': '#002E6A',
+        'dark-secondary-container': '#0566D9',
+        'dark-on-secondary-container': '#E6ECFF',
+        'dark-tertiary': '#9AFFEE',
+        'dark-on-tertiary': '#003731',
+        'dark-tertiary-container': '#5CE6D2',
+        'dark-on-tertiary-container': '#003731',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0A0E17',
+        'dark-on-background': '#DFE2F0',
+        'dark-surface': '#0F131D',
+        'dark-surface-dim': '#0A0E17',
+        'dark-surface-bright': '#262A34',
+        'dark-surface-container-lowest': '#070A12',
+        'dark-surface-container-low': '#141925',
+        'dark-surface-container': '#19202E',
+        'dark-surface-container-high': '#21293A',
+        'dark-surface-container-highest': '#2B3447',
+        'dark-on-surface': '#E6E9F5',
+        'dark-surface-variant': '#2B3648',
+        'dark-on-surface-variant': '#BAC9CC',
+        'dark-outline': '#7D8C96',
+        'dark-outline-variant': '#2B374A',
+        'dark-inverse-surface': '#DFE2F0',
+        'dark-inverse-on-surface': '#171C25',
+        'dark-inverse-primary': '#006875',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Geist"', 'sans-serif'],
+        'body': ['"Geist"', 'sans-serif'],
+        'label': ['"Geist"', 'sans-serif'],
+        'mono': ['"Geist Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-background text-dark-on-background font-body min-h-screen antialiased">
+  <div class="flex min-h-screen">
+    <aside id="app-sidebar" class="hidden lg:flex flex-col w-64 min-h-screen bg-dark-surface border-r border-dark-outline-variant shrink-0 transition-all duration-surface-enter">
+      <div class="h-16 px-gutter-md flex items-center justify-between border-b border-dark-outline-variant">
+        <a href="../landing/LandingPage.html" class="flex items-center gap-gutter-sm overflow-hidden">
+          <span class="w-8 h-8 rounded bg-dark-primary-container text-dark-on-primary-container flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">bolt</span>
+          </span>
+          <span class="sidebar-label font-headline text-title-md text-dark-on-surface whitespace-nowrap">VOLTRESCUE <span class="text-cyan-pulse">AI</span></span>
+        </a>
+      </div>
+      <nav aria-label="Dashboard Navigation" class="flex-1 p-gutter-sm flex flex-col gap-gutter-xs overflow-y-auto">
+        <a href="../landing/LandingPage.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">home</span>
+          <span class="sidebar-label font-label text-label-lg">Overview</span>
+        </a>
+        <a href="../command-center/CommandCenter.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">dashboard</span>
+          <span class="sidebar-label font-label text-label-lg">Command Center</span>
+        </a>
+        <a href="../fault-intelligence/FaultIntelligence.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">troubleshoot</span>
+          <span class="sidebar-label font-label text-label-lg">Fault Intelligence</span>
+        </a>
+        <a href="StationNetwork.html" aria-current="page" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded bg-dark-surface-container-high border border-cyan-pulse/40 text-dark-primary">
+          <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">hub</span>
+          <span class="sidebar-label font-label text-label-lg">Station Network</span>
+        </a>
+        <a href="../ai-agent-control/AIAgentControlRoom.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">smart_toy</span>
+          <span class="sidebar-label font-label text-label-lg">AI Agent Control</span>
+        </a>
+        <a href="../technicians/TechnicianManagement.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">engineering</span>
+          <span class="sidebar-label font-label text-label-lg">Technicians</span>
+        </a>
+        <a href="../driver-impact/DriverImpact.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">electric_moped</span>
+          <span class="sidebar-label font-label text-label-lg">Driver Impact</span>
+        </a>
+        <a href="../analytics/Analytics.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">monitoring</span>
+          <span class="sidebar-label font-label text-label-lg">Analytics</span>
+        </a>
+        <a href="../incident-history/IncidentHistory.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">history</span>
+          <span class="sidebar-label font-label text-label-lg">Incident History</span>
+        </a>
+        <a href="../settings/Settings.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">settings</span>
+          <span class="sidebar-label font-label text-label-lg">Settings</span>
+        </a>
+      </nav>
+      <div class="p-gutter-sm border-t border-dark-outline-variant">
+        <button type="button" onclick="toggleSidebar()" class="w-full flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container hover:text-dark-on-surface cursor-pointer">
+          <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">left_panel_close</span>
+          <span class="sidebar-label font-label text-label-md">Collapse Sidebar</span>
+        </button>
+      </div>
+    </aside>
+
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="sticky top-0 z-30 h-16 bg-dark-surface/85 backdrop-blur-md border-b border-dark-outline-variant px-gutter-md md:px-gutter-lg flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm md:gap-gutter-md flex-1 max-w-md">
+          <button type="button" onclick="toggleMobileNav()" aria-label="Open navigation menu" class="lg:hidden w-9 h-9 rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface flex items-center justify-center shrink-0 cursor-pointer">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+          <div class="relative flex items-center w-full">
+            <span class="material-symbols-outlined absolute left-gutter-md text-dark-on-surface-variant text-title-md pointer-events-none" aria-hidden="true">search</span>
+            <input id="topbar-search" type="search" oninput="syncSearch(this.value)" placeholder="Search stations by ID, name, location..." class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant pl-10 pr-gutter-md py-gutter-xs font-body text-body-md text-dark-on-surface placeholder:text-dark-outline focus:border-cyan-pulse focus:ring-1 focus:ring-cyan-pulse">
+          </div>
+        </div>
+        <div class="flex items-center gap-gutter-md">
+          <span class="hidden sm:inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant font-mono text-mono-sm text-teal-verified">
+            <span class="w-2 h-2 rounded-full bg-teal-verified" aria-hidden="true"></span>
+            DEMO DATA · Simulated Network
+          </span>
+          <div class="flex items-center gap-gutter-sm pl-gutter-sm border-l border-dark-outline-variant">
+            <div class="w-8 h-8 rounded-full bg-dark-secondary-container text-dark-on-secondary-container flex items-center justify-center font-label text-label-md">EV</div>
+            <div class="hidden md:block">
+              <p class="font-label text-label-md text-dark-on-surface leading-tight">Elena Vance</p>
+              <p class="font-body text-body-sm text-dark-on-surface-variant leading-tight">NOC Lead</p>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="flex-1 p-gutter-md md:p-gutter-lg flex flex-col gap-gutter-lg">
+        <!-- Page Header -->
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div>
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <h1 class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface">Station Network</h1>
+              <span class="px-gutter-sm py-0.5 rounded-full bg-dark-surface-container border border-dark-outline-variant font-mono text-mono-sm text-cyan-pulse">DEMO DATA</span>
+            </div>
+            <p class="font-body text-body-md text-dark-on-surface-variant mt-gutter-xs">Enterprise swap hub telemetry map, bay capacity monitoring, and nearby rider rerouting (MapLibre GL JS / OSM-ready).</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <button type="button" onclick="openReportFaultModal()" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface hover:border-cyan-pulse/60 font-label text-label-md cursor-pointer transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md text-dark-error" aria-hidden="true">report_problem</span>
+              <span>Report Fault</span>
+            </button>
+            <button type="button" onclick="findNearbyForSelected()" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-dark-primary-container text-dark-on-primary-container hover:bg-dark-primary font-label text-label-md cursor-pointer transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">near_me</span>
+              <span>Find Nearby Stations</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 4 Network KPI Cards -->
+        <section aria-label="Network Status KPIs" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-gutter-md">
+          <div class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-dark-on-surface-variant">Total Stations</span>
+              <span class="material-symbols-outlined text-title-lg text-cyan-pulse" aria-hidden="true">hub</span>
+            </div>
+            <p class="font-headline text-headline-md text-dark-on-surface tabular-nums">412</p>
+            <p class="font-mono text-mono-sm text-dark-on-surface-variant">6 Metro Zones · Demo Fleet</p>
+          </div>
+
+          <div class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-dark-on-surface-variant">Operational Stations</span>
+              <span class="material-symbols-outlined text-title-lg text-success" aria-hidden="true">check_circle</span>
+            </div>
+            <p class="font-headline text-headline-md text-success tabular-nums">391</p>
+            <p class="font-mono text-mono-sm text-on-success-container">94.9% Online · Normal Swap</p>
+          </div>
+
+          <div class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-dark-on-surface-variant">Faulty Stations</span>
+              <span class="material-symbols-outlined text-title-lg text-dark-error" aria-hidden="true">error</span>
+            </div>
+            <p class="font-headline text-headline-md text-dark-error tabular-nums">7</p>
+            <p class="font-mono text-mono-sm text-dark-on-error-container">Active AI Recovery · 2 Critical</p>
+          </div>
+
+          <div class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-dark-on-surface-variant">Stations Under Maintenance</span>
+              <span class="material-symbols-outlined text-title-lg text-warning" aria-hidden="true">build</span>
+            </div>
+            <p class="font-headline text-headline-md text-warning tabular-nums">11</p>
+            <p class="font-mono text-mono-sm text-dark-on-surface-variant">3 Offline · Scheduled Service</p>
+          </div>
+        </section>
+
+        <!-- Main Map + Detail Panel Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+          <!-- Interactive Dark Map -->
+          <section aria-label="Interactive Station Map" class="lg:col-span-8 rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+            <!-- Map Search & Status Filter Toolbar -->
+            <div class="flex flex-col xl:flex-row xl:items-center justify-between gap-gutter-sm">
+              <div class="relative flex items-center w-full xl:max-w-xs">
+                <span class="material-symbols-outlined absolute left-gutter-sm text-dark-on-surface-variant text-title-md pointer-events-none" aria-hidden="true">search</span>
+                <input id="map-search" type="search" oninput="syncSearch(this.value)" placeholder="Filter by ID, name, or district..." class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant pl-9 pr-gutter-sm py-gutter-xs font-body text-body-sm text-dark-on-surface placeholder:text-dark-outline focus:border-cyan-pulse focus:ring-1 focus:ring-cyan-pulse">
+              </div>
+              <div class="flex flex-wrap items-center gap-gutter-xs" role="group" aria-label="Filter stations by status">
+                <button type="button" data-filter="all" onclick="filterStations(&#39;all&#39;)" class="filter-pill px-gutter-sm py-1 rounded-full bg-dark-primary-container text-dark-on-primary-container font-label text-label-sm cursor-pointer transition-colors duration-state-change">All (8)</button>
+                <button type="button" data-filter="operational" onclick="filterStations(&#39;operational&#39;)" class="filter-pill px-gutter-sm py-1 rounded-full bg-dark-surface-container-low border border-dark-outline-variant text-on-success-container hover:border-success font-label text-label-sm cursor-pointer transition-colors duration-state-change">Operational (4)</button>
+                <button type="button" data-filter="faulty" onclick="filterStations(&#39;faulty&#39;)" class="filter-pill px-gutter-sm py-1 rounded-full bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-error-container hover:border-dark-error font-label text-label-sm cursor-pointer transition-colors duration-state-change">Fault Detected (2)</button>
+                <button type="button" data-filter="maintenance" onclick="filterStations(&#39;maintenance&#39;)" class="filter-pill px-gutter-sm py-1 rounded-full bg-dark-surface-container-low border border-dark-outline-variant text-on-warning-container hover:border-warning font-label text-label-sm cursor-pointer transition-colors duration-state-change">Maintenance (1)</button>
+                <button type="button" data-filter="offline" onclick="filterStations(&#39;offline&#39;)" class="filter-pill px-gutter-sm py-1 rounded-full bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface-variant hover:border-dark-outline font-label text-label-sm cursor-pointer transition-colors duration-state-change">Offline (1)</button>
+              </div>
+            </div>
+
+            <!-- Interactive Map Viewport (MapLibre GL JS / OSM-ready container) -->
+            <div id="map-viewport" data-maplibre-ready="true" data-tile-source="openstreetmap-dark-vector" class="relative w-full h-[460px] md:h-[520px] rounded bg-dark-surface-container-lowest border border-dark-outline-variant overflow-hidden select-none cursor-grab active:cursor-grabbing">
+              <!-- Top-left Map Engine Badge -->
+              <div class="absolute top-3 left-3 z-20 flex items-center gap-gutter-xs rounded bg-dark-surface-container/90 backdrop-blur-md border border-dark-outline-variant px-gutter-sm py-1 font-mono text-mono-sm text-dark-on-surface-variant">
+                <span class="w-2 h-2 rounded-full bg-cyan-pulse shrink-0" aria-hidden="true"></span>
+                <span>OSM Vector<span class="hidden sm:inline"> · Demo Canvas</span></span>
+                <span id="map-zoom-readout" class="text-cyan-pulse ml-1 tabular-nums">100%</span>
+              </div>
+
+              <!-- Top-right Zoom & Pan Controls -->
+              <div class="absolute top-3 right-3 z-20 flex flex-col gap-gutter-xs">
+                <div class="flex flex-col rounded bg-dark-surface-container/90 backdrop-blur-md border border-dark-outline-variant overflow-hidden">
+                  <button type="button" onclick="zoomMap(0.2)" aria-label="Zoom in" class="w-9 h-9 flex items-center justify-center text-dark-on-surface hover:bg-dark-surface-container-high border-b border-dark-outline-variant cursor-pointer">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+                  </button>
+                  <button type="button" onclick="zoomMap(-0.2)" aria-label="Zoom out" class="w-9 h-9 flex items-center justify-center text-dark-on-surface hover:bg-dark-surface-container-high border-b border-dark-outline-variant cursor-pointer">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">remove</span>
+                  </button>
+                  <button type="button" onclick="resetMapView()" aria-label="Reset map view" class="w-9 h-9 flex items-center justify-center text-cyan-pulse hover:bg-dark-surface-container-high cursor-pointer">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">my_location</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Pan & Zoom Transformable Stage -->
+              <div id="map-stage" class="absolute inset-0 origin-center transition-transform duration-150 ease-out" style="transform: translate(0px, 0px) scale(1);">
+                <!-- Dark Metro Vector Map SVG -->
+                <svg viewBox="0 0 800 520" class="w-full h-full pointer-events-none" aria-label="Dark station network map">
+                  <defs>
+                    <pattern id="osm-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#141925" stroke-width="1"></path>
+                    </pattern>
+                    <radialGradient id="cyan-glow" cx="50%" cy="50%" r="50%">
+                      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.14"></stop>
+                      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"></stop>
+                    </radialGradient>
+                  </defs>
+                  <rect width="800" height="520" fill="url(#osm-grid)"></rect>
+                  <circle cx="400" cy="260" r="240" fill="url(#cyan-glow)"></circle>
+                  <!-- Waterway / Bay Contour -->
+                  <path d="M 0 450 Q 220 410 420 445 T 800 390 L 800 520 L 0 520 Z" fill="#0A111F" stroke="#1E293B" stroke-width="1.5"></path>
+                  <!-- Arterial Roads -->
+                  <path d="M 40 390 Q 260 280 430 220 T 760 80" fill="none" stroke="#2B374A" stroke-width="3.5"></path>
+                  <path d="M 110 70 L 380 245 L 690 385" fill="none" stroke="#2B374A" stroke-width="2.5" stroke-dasharray="7 5"></path>
+                  <path d="M 220 20 L 260 460" fill="none" stroke="#1E293B" stroke-width="2"></path>
+                  <path d="M 540 20 L 510 460" fill="none" stroke="#1E293B" stroke-width="2"></path>
+                  <path d="M 20 190 L 780 175" fill="none" stroke="#1E293B" stroke-width="1.5"></path>
+                  <!-- District Labels -->
+                  <text x="195" y="130" fill="#7D8C96" font-family="Geist Mono, monospace" font-size="10" letter-spacing="2">NORTHGATE</text>
+                  <text x="275" y="210" fill="#7D8C96" font-family="Geist Mono, monospace" font-size="10" letter-spacing="2">DOWNTOWN</text>
+                  <text x="530" y="120" fill="#7D8C96" font-family="Geist Mono, monospace" font-size="10" letter-spacing="2">MIDTOWN WEST</text>
+                  <text x="545" y="320" fill="#7D8C96" font-family="Geist Mono, monospace" font-size="10" letter-spacing="2">HARBOR EAST</text>
+                  <text x="115" y="340" fill="#7D8C96" font-family="Geist Mono, monospace" font-size="10" letter-spacing="2">CIVIC PLAZA</text>
+                </svg>
+
+                <!-- Dynamic Nearby Alternative Route Lines -->
+                <svg id="nearby-routes-svg" viewBox="0 0 100 100" preserveAspectRatio="none" class="absolute inset-0 w-full h-full pointer-events-none"></svg>
+
+                <!-- Dynamic Station Markers Container -->
+                <div id="map-markers-layer" class="absolute inset-0"></div>
+              </div>
+
+              <!-- Bottom-left Map Legend -->
+              <div class="absolute bottom-3 left-3 z-20 rounded bg-dark-surface-container/90 backdrop-blur-md border border-dark-outline-variant px-gutter-md py-gutter-xs flex flex-wrap items-center gap-gutter-md font-label text-label-sm text-dark-on-surface-variant">
+                <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-success"></span>Operational</span>
+                <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-dark-error"></span>Fault Detected</span>
+                <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-warning"></span>Maintenance</span>
+                <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-dark-outline"></span>Offline</span>
+              </div>
+
+              <!-- Bottom-right Visible Count -->
+              <div class="hidden sm:flex absolute bottom-3 right-3 z-20 rounded bg-dark-surface-container/90 backdrop-blur-md border border-dark-outline-variant px-gutter-sm py-gutter-xs font-mono text-mono-sm text-dark-on-surface-variant">
+                Showing <span id="visible-marker-count" class="text-cyan-pulse mx-1 tabular-nums">8</span> hubs
+              </div>
+            </div>
+
+            <!-- Quick Map Tip Bar -->
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm text-body-sm text-dark-on-surface-variant">
+              <span class="inline-flex items-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-title-md text-cyan-pulse" aria-hidden="true">pan_tool_alt</span>
+                Drag map to pan · Click any marker to inspect telemetry &amp; nearby alternatives
+              </span>
+              <button type="button" onclick="clearNearbyRoutes()" id="btn-clear-routes" class="hidden font-label text-label-sm text-cyan-pulse hover:underline cursor-pointer">Clear Nearby Routes</button>
+            </div>
+          </section>
+
+          <!-- Right-Side Station Detail Panel -->
+          <aside id="station-detail-panel" aria-label="Selected Station Details" class="lg:col-span-4 rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-md md:p-gutter-lg flex flex-col gap-gutter-md">
+            <!-- Header: Station Name, ID, Location, Status -->
+            <div class="flex items-start justify-between gap-gutter-sm border-b border-dark-outline-variant pb-gutter-md">
+              <div class="min-w-0">
+                <div class="flex items-center gap-gutter-xs">
+                  <span id="sn-id" class="font-mono text-mono-md text-cyan-pulse">ST-402</span>
+                  <span class="font-mono text-mono-sm text-dark-outline">·</span>
+                  <span id="sn-zone" class="font-mono text-mono-sm text-dark-on-surface-variant">Zone 01</span>
+                </div>
+                <h2 id="sn-name" class="font-headline text-headline-md text-dark-on-surface mt-0.5">Downtown Hub</h2>
+                <p id="sn-location" class="font-body text-body-sm text-dark-on-surface-variant mt-0.5 flex items-center gap-1">
+                  <span class="material-symbols-outlined text-body-md text-dark-outline shrink-0" aria-hidden="true">location_on</span>
+                  <span>4th &amp; Mission St, Downtown District</span>
+                </p>
+              </div>
+              <span id="sn-status" class="shrink-0 px-gutter-sm py-gutter-xs rounded-full bg-dark-error-container text-dark-on-error-container font-label text-label-sm">Fault Detected</span>
+            </div>
+
+            <!-- Battery Capacity & Charging Bay Availability -->
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <div class="rounded bg-dark-surface-container-low border border-dark-outline-variant p-gutter-sm">
+                <span class="font-label text-label-sm text-dark-on-surface-variant">Available Batteries</span>
+                <p class="font-headline text-title-lg text-dark-on-surface tabular-nums mt-0.5">
+                  <span id="sn-available-batteries">11</span>
+                  <span class="text-body-sm font-body text-dark-on-surface-variant">/ <span id="sn-total-capacity">16</span> Cap</span>
+                </p>
+                <div class="w-full h-1.5 rounded-full bg-dark-surface-container-highest mt-gutter-xs overflow-hidden">
+                  <div id="sn-battery-bar" class="h-full rounded-full bg-cyan-pulse" style="width: 69%"></div>
+                </div>
+              </div>
+              <div class="rounded bg-dark-surface-container-low border border-dark-outline-variant p-gutter-sm">
+                <span class="font-label text-label-sm text-dark-on-surface-variant">Charging Bays</span>
+                <p id="sn-charging-bays" class="font-headline text-title-lg text-dark-on-surface tabular-nums mt-0.5">4 / 16 Free</p>
+                <p class="font-mono text-mono-sm text-dark-on-surface-variant mt-gutter-xs">Fast-Charge 3.2 kW</p>
+              </div>
+            </div>
+
+            <!-- Telemetry Specs List -->
+            <div class="rounded bg-dark-surface-container-low border border-dark-outline-variant divide-y divide-dark-outline-variant">
+              <div class="px-gutter-sm py-gutter-xs flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-sm text-dark-on-surface-variant">Power Connectivity</span>
+                <span id="sn-power" class="font-mono text-mono-sm text-success text-right">Grid Online · 480V</span>
+              </div>
+              <div class="px-gutter-sm py-gutter-xs flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-sm text-dark-on-surface-variant">Communication</span>
+                <span id="sn-comms" class="font-mono text-mono-sm text-teal-verified text-right">OCPP 2.0.1 · 22 ms</span>
+              </div>
+              <div class="px-gutter-sm py-gutter-xs flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-sm text-dark-on-surface-variant">Last Telemetry Update</span>
+                <span id="sn-updated" class="font-mono text-mono-sm text-dark-on-surface tabular-nums text-right">12s ago (Demo)</span>
+              </div>
+              <div class="px-gutter-sm py-gutter-xs flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-sm text-dark-on-surface-variant">Active Incidents</span>
+                <span id="sn-incident" class="font-mono text-mono-sm text-dark-error text-right">INC-8841 · Bay 07 Lock</span>
+              </div>
+              <div class="px-gutter-sm py-gutter-xs flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-sm text-dark-on-surface-variant">Assigned Technician</span>
+                <span id="sn-tech" class="font-body text-body-sm text-dark-on-surface text-right">Maya Lin · En Route (6m)</span>
+              </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-xs">
+              <button type="button" onclick="openStationDetailsModal()" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-sm rounded bg-dark-primary-container text-dark-on-primary-container hover:bg-dark-primary font-label text-label-md cursor-pointer transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+                <span>View Station Details</span>
+              </button>
+              <button type="button" onclick="openIncidentModal()" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-sm rounded bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface hover:border-cyan-pulse/60 font-label text-label-md cursor-pointer transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md text-dark-secondary" aria-hidden="true">assignment_late</span>
+                <span>View Incident</span>
+              </button>
+              <button type="button" onclick="openReportFaultModal()" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-sm rounded bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface hover:border-dark-error/60 font-label text-label-md cursor-pointer transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md text-dark-error" aria-hidden="true">report</span>
+                <span>Report Fault</span>
+              </button>
+              <button type="button" onclick="findNearbyForSelected()" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-sm rounded bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface hover:border-cyan-pulse/60 font-label text-label-md cursor-pointer transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md text-cyan-pulse" aria-hidden="true">near_me</span>
+                <span>Find Nearby Stations</span>
+              </button>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Bottom Grid: Nearby Alternative Stations + Recent Network Activity -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+          <!-- NEARBY ALTERNATIVE STATIONS -->
+          <section aria-label="Nearby Alternative Stations" class="lg:col-span-7 rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-md md:p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm border-b border-dark-outline-variant pb-gutter-sm">
+              <div>
+                <h2 class="font-headline text-title-lg text-dark-on-surface">Nearby Alternative Stations</h2>
+                <p class="font-body text-body-sm text-dark-on-surface-variant">Operational hubs closest to <span id="nearby-origin-label" class="font-mono text-cyan-pulse">ST-402 · Downtown Hub</span> for rider rerouting.</p>
+              </div>
+              <span class="px-gutter-sm py-0.5 rounded-full bg-dark-surface-container-low border border-dark-outline-variant font-mono text-mono-sm text-teal-verified">Auto-Ranked</span>
+            </div>
+            <div id="nearby-stations-list" class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm"></div>
+          </section>
+
+          <!-- RECENT NETWORK ACTIVITY -->
+          <section aria-label="Recent Network Activity" class="lg:col-span-5 rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-md md:p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-sm border-b border-dark-outline-variant pb-gutter-sm">
+              <div>
+                <h2 class="font-headline text-title-lg text-dark-on-surface">Recent Network Activity</h2>
+                <p class="font-body text-body-sm text-dark-on-surface-variant">Simulated NOC events &amp; dispatch updates.</p>
+              </div>
+              <span class="font-mono text-mono-sm text-dark-on-surface-variant">DEMO FEED</span>
+            </div>
+            <div id="network-activity-feed" class="flex flex-col gap-gutter-sm"></div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-nav-drawer" class="fixed inset-0 z-50 lg:hidden hidden" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+    <div class="fixed inset-0 bg-dark-background/80 backdrop-blur-sm" onclick="toggleMobileNav()"></div>
+    <aside class="relative w-72 max-w-[85vw] min-h-screen bg-dark-surface border-r border-dark-outline-variant flex flex-col p-gutter-sm z-10">
+      <div class="h-14 px-gutter-sm flex items-center justify-between border-b border-dark-outline-variant mb-gutter-sm">
+        <span class="font-headline text-title-md text-dark-on-surface">VOLTRESCUE <span class="text-cyan-pulse">AI</span></span>
+        <button type="button" onclick="toggleMobileNav()" aria-label="Close navigation menu" class="w-8 h-8 rounded flex items-center justify-center text-dark-on-surface-variant hover:bg-dark-surface-container cursor-pointer">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <nav class="flex-1 flex flex-col gap-gutter-xs">
+        <a href="../landing/LandingPage.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">home</span><span class="font-label text-label-lg">Overview</span></a>
+        <a href="../command-center/CommandCenter.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">dashboard</span><span class="font-label text-label-lg">Command Center</span></a>
+        <a href="../fault-intelligence/FaultIntelligence.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">troubleshoot</span><span class="font-label text-label-lg">Fault Intelligence</span></a>
+        <a href="StationNetwork.html" aria-current="page" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded bg-dark-surface-container-high border border-cyan-pulse/40 text-dark-primary"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">hub</span><span class="font-label text-label-lg">Station Network</span></a>
+        <a href="../ai-agent-control/AIAgentControlRoom.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">smart_toy</span><span class="font-label text-label-lg">AI Agent Control</span></a>
+        <a href="../technicians/TechnicianManagement.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">engineering</span><span class="font-label text-label-lg">Technicians</span></a>
+        <a href="../driver-impact/DriverImpact.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">electric_moped</span><span class="font-label text-label-lg">Driver Impact</span></a>
+        <a href="../analytics/Analytics.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">monitoring</span><span class="font-label text-label-lg">Analytics</span></a>
+        <a href="../incident-history/IncidentHistory.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">history</span><span class="font-label text-label-lg">Incident History</span></a>
+        <a href="../settings/Settings.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:bg-dark-surface-container"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">settings</span><span class="font-label text-label-lg">Settings</span></a>
+      </nav>
+    </aside>
+  </div>
+
+  <!-- Modal: View Station Details (Bay Matrix) -->
+  <div id="modal-station-details" class="fixed inset-0 z-50 hidden items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="modal-details-title">
+    <div class="fixed inset-0 bg-dark-background/80 backdrop-blur-sm" onclick="closeModal(&#39;modal-station-details&#39;)"></div>
+    <div class="relative w-full max-w-xl rounded-lg bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md z-10">
+      <div class="flex items-start justify-between gap-gutter-sm border-b border-dark-outline-variant pb-gutter-sm">
+        <div>
+          <span id="md-id" class="font-mono text-mono-sm text-cyan-pulse">ST-402 · DEMO TELEMETRY</span>
+          <h3 id="modal-details-title" class="font-headline text-headline-md text-dark-on-surface">Downtown Hub — Bay Matrix</h3>
+        </div>
+        <button type="button" onclick="closeModal(&#39;modal-station-details&#39;)" aria-label="Close modal" class="w-8 h-8 rounded flex items-center justify-center text-dark-on-surface-variant hover:bg-dark-surface-container-high cursor-pointer">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div id="md-bay-grid" class="grid grid-cols-4 gap-gutter-xs"></div>
+      <div class="flex items-center justify-between pt-gutter-sm border-t border-dark-outline-variant">
+        <span class="font-mono text-mono-sm text-dark-on-surface-variant">16-Bay Cabinet · Simulated Demo Readout</span>
+        <button type="button" onclick="closeModal(&#39;modal-station-details&#39;)" class="px-gutter-md py-gutter-xs rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-md cursor-pointer">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Report Fault -->
+  <div id="modal-report-fault" class="fixed inset-0 z-50 hidden items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="modal-fault-title">
+    <div class="fixed inset-0 bg-dark-background/80 backdrop-blur-sm" onclick="closeModal(&#39;modal-report-fault&#39;)"></div>
+    <form onsubmit="submitDemoFault(event)" class="relative w-full max-w-lg rounded-lg bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md z-10">
+      <div class="flex items-start justify-between gap-gutter-sm border-b border-dark-outline-variant pb-gutter-sm">
+        <div>
+          <span class="font-mono text-mono-sm text-dark-error">DEMO FAULT INTAKE</span>
+          <h3 id="modal-fault-title" class="font-headline text-headline-md text-dark-on-surface">Report Station Fault</h3>
+        </div>
+        <button type="button" onclick="closeModal(&#39;modal-report-fault&#39;)" aria-label="Close modal" class="w-8 h-8 rounded flex items-center justify-center text-dark-on-surface-variant hover:bg-dark-surface-container-high cursor-pointer">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="grid grid-cols-2 gap-gutter-sm">
+        <div>
+          <label for="rf-station" class="block font-label text-label-sm text-dark-on-surface-variant mb-1">Station ID</label>
+          <input id="rf-station" type="text" readonly class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-sm py-gutter-xs font-mono text-mono-md text-cyan-pulse">
+        </div>
+        <div>
+          <label for="rf-severity" class="block font-label text-label-sm text-dark-on-surface-variant mb-1">Severity</label>
+          <select id="rf-severity" class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-sm py-gutter-xs font-body text-body-md text-dark-on-surface">
+            <option value="Critical">Critical — Bay Offline</option>
+            <option value="High">High — Degraded Swap</option>
+            <option value="Medium">Medium — Warning</option>
+          </select>
+        </div>
+      </div>
+      <div>
+        <label for="rf-notes" class="block font-label text-label-sm text-dark-on-surface-variant mb-1">Fault Description</label>
+        <textarea id="rf-notes" rows="3" required placeholder="Describe actuator, thermal, or OCPP communication fault..." class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-sm py-gutter-xs font-body text-body-md text-dark-on-surface"></textarea>
+      </div>
+      <div class="flex items-center justify-end gap-gutter-sm pt-gutter-xs">
+        <button type="button" onclick="closeModal(&#39;modal-report-fault&#39;)" class="px-gutter-md py-gutter-xs rounded bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface font-label text-label-md cursor-pointer">Cancel</button>
+        <button type="submit" class="px-gutter-md py-gutter-xs rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-md cursor-pointer">Submit Demo Fault</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- Modal: View Incident -->
+  <div id="modal-incident" class="fixed inset-0 z-50 hidden items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="modal-inc-title">
+    <div class="fixed inset-0 bg-dark-background/80 backdrop-blur-sm" onclick="closeModal(&#39;modal-incident&#39;)"></div>
+    <div class="relative w-full max-w-lg rounded-lg bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md z-10">
+      <div class="flex items-start justify-between gap-gutter-sm border-b border-dark-outline-variant pb-gutter-sm">
+        <div>
+          <span id="mi-code" class="font-mono text-mono-sm text-cyan-pulse">INC-8841 · DEMO INCIDENT</span>
+          <h3 id="modal-inc-title" class="font-headline text-headline-md text-dark-on-surface">Incident Summary</h3>
+        </div>
+        <button type="button" onclick="closeModal(&#39;modal-incident&#39;)" aria-label="Close modal" class="w-8 h-8 rounded flex items-center justify-center text-dark-on-surface-variant hover:bg-dark-surface-container-high cursor-pointer">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <p id="mi-summary" class="font-body text-body-md text-dark-on-surface"></p>
+      <div class="rounded bg-dark-surface-container-low border border-dark-outline-variant p-gutter-sm flex items-center justify-between">
+        <span class="font-label text-label-sm text-dark-on-surface-variant">Assigned Technician</span>
+        <span id="mi-tech" class="font-label text-label-md text-dark-on-surface"></span>
+      </div>
+      <div class="flex flex-wrap items-center justify-end gap-gutter-sm pt-gutter-xs">
+        <button type="button" onclick="closeModal(&#39;modal-incident&#39;)" class="px-gutter-md py-gutter-xs rounded bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface font-label text-label-md cursor-pointer">Close</button>
+        <a href="../fault-intelligence/FaultIntelligence.html" class="px-gutter-md py-gutter-xs rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-md">Open Fault Intelligence</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast-banner" role="status" aria-live="polite" class="fixed bottom-5 right-5 z-50 hidden items-center gap-gutter-sm rounded-md bg-dark-surface-container-high border border-cyan-pulse/60 px-gutter-md py-gutter-sm shadow-lg">
+    <span class="material-symbols-outlined text-title-md text-cyan-pulse" aria-hidden="true">info</span>
+    <span id="toast-text" class="font-label text-label-md text-dark-on-surface"></span>
+  </div>
+
+  <script>
+    const STATIONS = [
+      {
+        id: 'ST-402',
+        name: 'Downtown Hub',
+        zone: 'Zone 01',
+        location: '4th & Mission St, Downtown District',
+        status: 'faulty',
+        statusLabel: 'Fault Detected',
+        availableBatteries: 11,
+        totalCapacity: 16,
+        chargingBays: '4 / 16 Free',
+        power: 'Grid Online · 480V',
+        comms: 'OCPP 2.0.1 · 22 ms',
+        updated: '12s ago (Demo)',
+        incident: 'INC-8841 · Bay 07 Lock',
+        incidentSummary: 'Solenoid lock actuator timeout detected on Bay 07. AI Agent 02 recommends safe bay isolation while remaining 11 charged packs stay available.',
+        tech: 'Maya Lin · En Route (6m)',
+        x: 34, y: 38,
+        nearby: [
+          { id: 'ST-305', dist: '0.9 km', eta: '3 min ride' },
+          { id: 'ST-118', dist: '1.4 km', eta: '5 min ride' }
+        ]
+      },
+      {
+        id: 'ST-118',
+        name: 'Midtown West',
+        zone: 'Zone 02',
+        location: '720 Westgate Ave, Midtown West',
+        status: 'operational',
+        statusLabel: 'Operational',
+        availableBatteries: 15,
+        totalCapacity: 16,
+        chargingBays: '1 / 16 Free',
+        power: 'Grid Online · 480V',
+        comms: 'OCPP 2.0.1 · 18 ms',
+        updated: '4s ago (Demo)',
+        incident: 'None · All Bays Nominal',
+        incidentSummary: 'No active incidents. All 16 swap bays operating within nominal thermal and voltage thresholds.',
+        tech: 'Standby Pool · Zone 02',
+        x: 68, y: 24,
+        nearby: [
+          { id: 'ST-305', dist: '1.2 km', eta: '4 min ride' },
+          { id: 'ST-512', dist: '1.8 km', eta: '6 min ride' }
+        ]
+      },
+      {
+        id: 'ST-209',
+        name: 'Harbor East',
+        zone: 'Zone 04',
+        location: 'Pier 14 Promenade, Harbor East',
+        status: 'maintenance',
+        statusLabel: 'Under Maintenance',
+        availableBatteries: 9,
+        totalCapacity: 16,
+        chargingBays: '3 / 16 Free',
+        power: 'Grid Online · 480V',
+        comms: 'OCPP 2.0.1 · 29 ms',
+        updated: '28s ago (Demo)',
+        incident: 'MNT-204 · Thermal Fan Cal',
+        incidentSummary: 'Scheduled preventive intake fan calibration on Bays 09–12. Partial swap service remains active.',
+        tech: 'Marcus Cole · On Site',
+        x: 58, y: 66,
+        nearby: [
+          { id: 'ST-118', dist: '1.6 km', eta: '5 min ride' },
+          { id: 'ST-305', dist: '1.9 km', eta: '7 min ride' }
+        ]
+      },
+      {
+        id: 'ST-305',
+        name: 'Civic Plaza',
+        zone: 'Zone 01',
+        location: '105 Civic Center Plaza, Downtown',
+        status: 'operational',
+        statusLabel: 'Operational',
+        availableBatteries: 16,
+        totalCapacity: 16,
+        chargingBays: '0 / 16 Free',
+        power: 'Grid Online · 480V',
+        comms: 'OCPP 2.0.1 · 14 ms',
+        updated: '3s ago (Demo)',
+        incident: 'None · Peak Ready',
+        incidentSummary: 'No active incidents. 16/16 packs fully charged and ready for high-volume rider rerouting.',
+        tech: 'Standby Pool · Zone 01',
+        x: 24, y: 68,
+        nearby: [
+          { id: 'ST-118', dist: '1.4 km', eta: '5 min ride' },
+          { id: 'ST-512', dist: '1.7 km', eta: '6 min ride' }
+        ]
+      },
+      {
+        id: 'ST-512',
+        name: 'Tech Park North',
+        zone: 'Zone 03',
+        location: '880 Innovation Way, Tech Park',
+        status: 'operational',
+        statusLabel: 'Operational',
+        availableBatteries: 14,
+        totalCapacity: 16,
+        chargingBays: '2 / 16 Free',
+        power: 'Grid Online · 480V',
+        comms: 'OCPP 2.0.1 · 16 ms',
+        updated: '9s ago (Demo)',
+        incident: 'None · All Bays Nominal',
+        incidentSummary: 'No active incidents. Normal swap cadence observed.',
+        tech: 'Standby Pool · Zone 03',
+        x: 48, y: 18,
+        nearby: [
+          { id: 'ST-118', dist: '1.3 km', eta: '4 min ride' },
+          { id: 'ST-601', dist: '2.1 km', eta: '7 min ride' }
+        ]
+      },
+      {
+        id: 'ST-601',
+        name: 'Northgate Transit',
+        zone: 'Zone 05',
+        location: '2100 Northgate Blvd, Northgate',
+        status: 'operational',
+        statusLabel: 'Operational',
+        availableBatteries: 13,
+        totalCapacity: 16,
+        chargingBays: '3 / 16 Free',
+        power: 'Grid Online · 480V',
+        comms: 'OCPP 2.0.1 · 19 ms',
+        updated: '15s ago (Demo)',
+        incident: 'None · All Bays Nominal',
+        incidentSummary: 'No active incidents. Transit hub operating normally.',
+        tech: 'Standby Pool · Zone 05',
+        x: 20, y: 24,
+        nearby: [
+          { id: 'ST-512', dist: '1.5 km', eta: '5 min ride' },
+          { id: 'ST-305', dist: '2.2 km', eta: '8 min ride' }
+        ]
+      },
+      {
+        id: 'ST-419',
+        name: 'South Pier Depot',
+        zone: 'Zone 04',
+        location: '310 Waterfront Dr, South Pier',
+        status: 'faulty',
+        statusLabel: 'Fault Detected',
+        availableBatteries: 6,
+        totalCapacity: 16,
+        chargingBays: '2 / 16 Free',
+        power: 'Grid Fluctuation · 442V',
+        comms: 'OCPP 2.0.1 · 64 ms',
+        updated: '41s ago (Demo)',
+        incident: 'INC-8845 · Inverter Fault',
+        incidentSummary: 'Phase-B rectifier undervoltage warning. AI Agent 03 throttled fast-charging to protect battery cells.',
+        tech: 'Devon Brooks · Dispatched',
+        x: 78, y: 52,
+        nearby: [
+          { id: 'ST-118', dist: '1.9 km', eta: '6 min ride' },
+          { id: 'ST-512', dist: '2.5 km', eta: '9 min ride' }
+        ]
+      },
+      {
+        id: 'ST-704',
+        name: 'Westbay Terminal',
+        zone: 'Zone 06',
+        location: '45 Westbay Rd, Westbay',
+        status: 'offline',
+        statusLabel: 'Offline',
+        availableBatteries: 0,
+        totalCapacity: 16,
+        chargingBays: '0 / 16 Free',
+        power: 'Grid Offline · Utility Outage',
+        comms: 'Heartbeat Lost · 6m ago',
+        updated: '6m ago (Demo)',
+        incident: 'INC-8839 · Utility Outage',
+        incidentSummary: 'Local utility feeder outage reported. Riders automatically redirected to Civic Plaza and Northgate.',
+        tech: 'Utility Liaison · Monitoring',
+        x: 14, y: 50,
+        nearby: [
+          { id: 'ST-305', dist: '1.1 km', eta: '4 min ride' },
+          { id: 'ST-601', dist: '1.8 km', eta: '6 min ride' }
+        ]
+      }
+    ];
+
+    const ACTIVITY_FEED = [
+      { id: 'ACT-1', time: '2m ago', type: 'fault', icon: 'error', color: 'text-dark-error', title: 'Fault Detected at ST-402', desc: 'Bay 07 solenoid lock timeout · AI Diagnosis started', stationId: 'ST-402' },
+      { id: 'ACT-2', time: '5m ago', type: 'tech', icon: 'engineering', color: 'text-cyan-pulse', title: 'Technician Assigned · Maya Lin', desc: 'Dispatched to ST-402 Downtown Hub (ETA 6 min)', stationId: 'ST-402' },
+      { id: 'ACT-3', time: '11m ago', type: 'maint', icon: 'build', color: 'text-warning', title: 'Maintenance Update · ST-209', desc: 'Marcus Cole started thermal fan calibration', stationId: 'ST-209' },
+      { id: 'ACT-4', time: '19m ago', type: 'recovery', icon: 'verified', color: 'text-success', title: 'Station Recovered · ST-118', desc: 'OCPP heartbeat verified at 18 ms · 15/16 packs ready', stationId: 'ST-118' }
+    ];
+
+    let selectedId = 'ST-402';
+    let currentFilter = 'all';
+    let currentSearch = '';
+    let showNearbyRoutes = false;
+    let mapZoom = 1;
+    let mapPan = { x: 0, y: 0 };
+    let isDragging = false;
+    let dragStart = { x: 0, y: 0 };
+
+    function statusStyles(status) {
+      if (status === 'operational') {
+        return {
+          pill: 'bg-success-container border-success text-on-success-container',
+          dot: 'bg-success',
+          badge: 'bg-success-container text-on-success-container'
+        };
+      }
+      if (status === 'faulty') {
+        return {
+          pill: 'bg-dark-error-container border-dark-error text-dark-on-error-container',
+          dot: 'bg-dark-error',
+          badge: 'bg-dark-error-container text-dark-on-error-container'
+        };
+      }
+      if (status === 'maintenance') {
+        return {
+          pill: 'bg-warning-container border-warning text-on-warning-container',
+          dot: 'bg-warning',
+          badge: 'bg-warning-container text-on-warning-container'
+        };
+      }
+      return {
+        pill: 'bg-dark-surface-container-high border-dark-outline text-dark-on-surface-variant',
+        dot: 'bg-dark-outline',
+        badge: 'bg-dark-surface-container-high text-dark-on-surface-variant'
+      };
+    }
+
+    function getFilteredStations() {
+      const q = currentSearch.trim().toLowerCase();
+      return STATIONS.filter(st => {
+        const matchesFilter = currentFilter === 'all' || st.status === currentFilter;
+        const matchesQuery = !q ||
+          st.id.toLowerCase().includes(q) ||
+          st.name.toLowerCase().includes(q) ||
+          st.location.toLowerCase().includes(q);
+        return matchesFilter && matchesQuery;
+      });
+    }
+
+    function renderMarkers() {
+      const layer = document.getElementById('map-markers-layer');
+      const filtered = getFilteredStations();
+      document.getElementById('visible-marker-count').textContent = filtered.length;
+
+      layer.innerHTML = filtered.map(st => {
+        const s = statusStyles(st.status);
+        const isSelected = st.id === selectedId;
+        const ringClass = isSelected
+          ? 'ring-2 ring-cyan-pulse ring-offset-2 ring-offset-dark-surface-container-lowest scale-110 z-10'
+          : 'hover:scale-105';
+        return `
+          <button type="button"
+            onclick="selectStation('${st.id}')"
+            style="left: ${st.x}%; top: ${st.y}%; transform: translate(-50%, -50%);"
+            class="absolute flex items-center gap-1.5 px-gutter-sm py-1 rounded-full border font-mono text-mono-sm whitespace-nowrap cursor-pointer transition-all duration-150 ${s.pill} ${ringClass}"
+            aria-label="${st.id} ${st.name} - ${st.statusLabel}">
+            <span class="w-2.5 h-2.5 rounded-full shrink-0 ${s.dot}"></span>
+            <span>${st.id}</span>
+          </button>
+        `;
+      }).join('');
+
+      renderNearbyRoutes();
+    }
+
+    function renderNearbyRoutes() {
+      const svg = document.getElementById('nearby-routes-svg');
+      const clearBtn = document.getElementById('btn-clear-routes');
+      if (!showNearbyRoutes) {
+        svg.innerHTML = '';
+        clearBtn.classList.add('hidden');
+        return;
+      }
+      const origin = STATIONS.find(s => s.id === selectedId);
+      if (!origin) return;
+      clearBtn.classList.remove('hidden');
+
+      svg.innerHTML = origin.nearby.map(alt => {
+        const target = STATIONS.find(s => s.id === alt.id);
+        if (!target) return '';
+        return `<line x1="${origin.x}" y1="${origin.y}" x2="${target.x}" y2="${target.y}" stroke="#00E5FF" stroke-width="0.6" stroke-dasharray="1.5 1.2" />`;
+      }).join('');
+    }
+
+    function renderDetailPanel() {
+      const st = STATIONS.find(s => s.id === selectedId) || STATIONS[0];
+      const s = statusStyles(st.status);
+      const pct = Math.round((st.availableBatteries / st.totalCapacity) * 100);
+
+      document.getElementById('sn-id').textContent = st.id;
+      document.getElementById('sn-zone').textContent = st.zone;
+      document.getElementById('sn-name').textContent = st.name;
+      document.getElementById('sn-location').querySelector('span:last-child').textContent = st.location;
+
+      const statusEl = document.getElementById('sn-status');
+      statusEl.textContent = st.statusLabel;
+      statusEl.className = `shrink-0 px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm ${s.badge}`;
+
+      document.getElementById('sn-available-batteries').textContent = st.availableBatteries;
+      document.getElementById('sn-total-capacity').textContent = st.totalCapacity;
+      document.getElementById('sn-battery-bar').style.width = pct + '%';
+      document.getElementById('sn-charging-bays').textContent = st.chargingBays;
+      document.getElementById('sn-power').textContent = st.power;
+      document.getElementById('sn-comms').textContent = st.comms;
+      document.getElementById('sn-updated').textContent = st.updated;
+      document.getElementById('sn-incident').textContent = st.incident;
+      document.getElementById('sn-tech').textContent = st.tech;
+
+      renderNearbyAlternatives(st);
+    }
+
+    function renderNearbyAlternatives(origin) {
+      document.getElementById('nearby-origin-label').textContent = `${origin.id} · ${origin.name}`;
+      const list = document.getElementById('nearby-stations-list');
+      list.innerHTML = origin.nearby.map(alt => {
+        const target = STATIONS.find(s => s.id === alt.id);
+        if (!target) return '';
+        return `
+          <div class="rounded bg-dark-surface-container-low border border-dark-outline-variant p-gutter-sm flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-start justify-between gap-gutter-xs">
+              <div>
+                <p class="font-mono text-mono-sm text-cyan-pulse">${target.id}</p>
+                <p class="font-label text-label-md text-dark-on-surface">${target.name}</p>
+              </div>
+              <span class="px-gutter-xs py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm shrink-0">${target.statusLabel}</span>
+            </div>
+            <div class="flex items-center justify-between text-body-sm text-dark-on-surface-variant font-mono">
+              <span>${alt.dist} · ${alt.eta}</span>
+              <span class="text-dark-on-surface tabular-nums">${target.availableBatteries}/${target.totalCapacity} Ready</span>
+            </div>
+            <button type="button" onclick="viewOnMap('${target.id}')" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-sm py-1.5 rounded bg-dark-surface-container border border-dark-outline-variant hover:border-cyan-pulse/60 text-dark-on-surface font-label text-label-sm cursor-pointer transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-body-lg text-cyan-pulse" aria-hidden="true">pin_drop</span>
+              <span>View on Map</span>
+            </button>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderActivityFeed() {
+      const feed = document.getElementById('network-activity-feed');
+      feed.innerHTML = ACTIVITY_FEED.map(item => `
+        <div class="rounded bg-dark-surface-container-low border border-dark-outline-variant p-gutter-sm flex items-start justify-between gap-gutter-sm">
+          <div class="flex items-start gap-gutter-sm min-w-0">
+            <span class="material-symbols-outlined text-title-md ${item.color} mt-0.5 shrink-0" aria-hidden="true">${item.icon}</span>
+            <div class="min-w-0">
+              <p class="font-label text-label-md text-dark-on-surface">${item.title}</p>
+              <p class="font-body text-body-sm text-dark-on-surface-variant">${item.desc}</p>
+              <span class="font-mono text-mono-sm text-dark-outline">${item.time} · Demo</span>
+            </div>
+          </div>
+          <button type="button" onclick="viewOnMap('${item.stationId}')" class="shrink-0 px-gutter-xs py-1 rounded bg-dark-surface-container border border-dark-outline-variant hover:border-cyan-pulse/60 font-label text-label-sm text-cyan-pulse cursor-pointer">View on Map</button>
+        </div>
+      `).join('');
+    }
+
+    function selectStation(id) {
+      selectedId = id;
+      renderMarkers();
+      renderDetailPanel();
+    }
+
+    function viewOnMap(id) {
+      currentFilter = 'all';
+      updateFilterButtons();
+      selectedId = id;
+      mapZoom = 1.2;
+      const st = STATIONS.find(s => s.id === id);
+      if (st) {
+        mapPan = { x: (50 - st.x) * 3, y: (50 - st.y) * 2 };
+      }
+      applyMapTransform();
+      renderMarkers();
+      renderDetailPanel();
+      showToast(`Centered map on ${id}`);
+    }
+
+    function findNearbyForSelected() {
+      showNearbyRoutes = true;
+      renderNearbyRoutes();
+      showToast(`Showing nearby operational alternatives for ${selectedId}`);
+    }
+
+    function clearNearbyRoutes() {
+      showNearbyRoutes = false;
+      renderNearbyRoutes();
+    }
+
+    function filterStations(type) {
+      currentFilter = type;
+      updateFilterButtons();
+      renderMarkers();
+    }
+
+    function updateFilterButtons() {
+      document.querySelectorAll('.filter-pill').forEach(btn => {
+        const active = btn.dataset.filter === currentFilter;
+        if (active) {
+          btn.className = 'filter-pill px-gutter-sm py-1 rounded-full bg-dark-primary-container text-dark-on-primary-container font-label text-label-sm cursor-pointer transition-colors duration-state-change';
+        } else {
+          btn.className = 'filter-pill px-gutter-sm py-1 rounded-full bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface-variant hover:border-cyan-pulse/60 font-label text-label-sm cursor-pointer transition-colors duration-state-change';
+        }
+      });
+    }
+
+    function syncSearch(val) {
+      currentSearch = val;
+      const top = document.getElementById('topbar-search');
+      const map = document.getElementById('map-search');
+      if (top && top.value !== val) top.value = val;
+      if (map && map.value !== val) map.value = val;
+      renderMarkers();
+    }
+
+    function zoomMap(delta) {
+      mapZoom = Math.min(2.0, Math.max(0.8, +(mapZoom + delta).toFixed(2)));
+      applyMapTransform();
+    }
+
+    function resetMapView() {
+      mapZoom = 1;
+      mapPan = { x: 0, y: 0 };
+      applyMapTransform();
+    }
+
+    function applyMapTransform() {
+      const stage = document.getElementById('map-stage');
+      stage.style.transform = `translate(${mapPan.x}px, ${mapPan.y}px) scale(${mapZoom})`;
+      document.getElementById('map-zoom-readout').textContent = Math.round(mapZoom * 100) + '%';
+    }
+
+    // Pan interaction
+    const viewport = document.getElementById('map-viewport');
+    viewport.addEventListener('pointerdown', e => {
+      if (e.target.closest('button')) return;
+      isDragging = true;
+      dragStart = { x: e.clientX - mapPan.x, y: e.clientY - mapPan.y };
+    });
+    window.addEventListener('pointermove', e => {
+      if (!isDragging) return;
+      mapPan = {
+        x: Math.max(-180, Math.min(180, e.clientX - dragStart.x)),
+        y: Math.max(-140, Math.min(140, e.clientY - dragStart.y))
+      };
+      applyMapTransform();
+    });
+    window.addEventListener('pointerup', () => { isDragging = false; });
+
+    // Modals
+    function openModal(id) {
+      const el = document.getElementById(id);
+      el.classList.remove('hidden');
+      el.classList.add('flex');
+    }
+    function closeModal(id) {
+      const el = document.getElementById(id);
+      el.classList.add('hidden');
+      el.classList.remove('flex');
+    }
+
+    function openStationDetailsModal() {
+      const st = STATIONS.find(s => s.id === selectedId) || STATIONS[0];
+      document.getElementById('md-id').textContent = `${st.id} · DEMO TELEMETRY`;
+      document.getElementById('modal-details-title').textContent = `${st.name} — Bay Matrix`;
+      const grid = document.getElementById('md-bay-grid');
+      let html = '';
+      for (let i = 1; i <= 16; i++) {
+        const bayNum = String(i).padStart(2, '0');
+        const isFault = st.status === 'faulty' && i === 7;
+        const isReady = !isFault && i <= st.availableBatteries;
+        const cls = isFault
+          ? 'bg-dark-error-container border-dark-error text-dark-on-error-container'
+          : isReady
+            ? 'bg-success-container/60 border-success/60 text-on-success-container'
+            : 'bg-dark-surface-container-low border-dark-outline-variant text-dark-on-surface-variant';
+        const stateText = isFault ? 'LOCK FAULT' : isReady ? '100% READY' : 'CHARGING';
+        html += `
+          <div class="rounded border p-gutter-xs flex flex-col gap-0.5 ${cls}">
+            <span class="font-mono text-mono-sm">BAY ${bayNum}</span>
+            <span class="font-label text-label-sm">${stateText}</span>
+          </div>
+        `;
+      }
+      grid.innerHTML = html;
+      openModal('modal-station-details');
+    }
+
+    function openReportFaultModal() {
+      document.getElementById('rf-station').value = selectedId;
+      document.getElementById('rf-notes').value = '';
+      openModal('modal-report-fault');
+    }
+
+    function submitDemoFault(e) {
+      e.preventDefault();
+      const stId = document.getElementById('rf-station').value;
+      const sev = document.getElementById('rf-severity').value;
+      const notes = document.getElementById('rf-notes').value.trim();
+      ACTIVITY_FEED.unshift({
+        id: 'ACT-' + Date.now(),
+        time: 'Just now',
+        type: 'fault',
+        icon: 'error',
+        color: 'text-dark-error',
+        title: `${sev} Fault Reported · ${stId}`,
+        desc: notes || 'Operator reported station fault (Demo)',
+        stationId: stId
+      });
+      renderActivityFeed();
+      closeModal('modal-report-fault');
+      showToast(`Demo fault logged for ${stId}`);
+    }
+
+    function openIncidentModal() {
+      const st = STATIONS.find(s => s.id === selectedId) || STATIONS[0];
+      document.getElementById('mi-code').textContent = `${st.incident} · DEMO`;
+      document.getElementById('modal-inc-title').textContent = `${st.id} — ${st.name}`;
+      document.getElementById('mi-summary').textContent = st.incidentSummary;
+      document.getElementById('mi-tech').textContent = st.tech;
+      openModal('modal-incident');
+    }
+
+    function showToast(msg) {
+      const banner = document.getElementById('toast-banner');
+      document.getElementById('toast-text').textContent = msg;
+      banner.classList.remove('hidden');
+      banner.classList.add('flex');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => {
+        banner.classList.add('hidden');
+        banner.classList.remove('flex');
+      }, 3200);
+    }
+
+    function toggleSidebar() {
+      const sb = document.getElementById('app-sidebar');
+      const labels = sb.querySelectorAll('.sidebar-label');
+      const collapsed = sb.classList.contains('w-20');
+      sb.classList.toggle('w-64', collapsed);
+      sb.classList.toggle('w-20', !collapsed);
+      labels.forEach(el => el.classList.toggle('hidden', !collapsed));
+    }
+
+    function toggleMobileNav() {
+      document.getElementById('mobile-nav-drawer').classList.toggle('hidden');
+    }
+
+    // Initialize
+    renderMarkers();
+    renderDetailPanel();
+    renderActivityFeed();
+  </script>
+
+
+</body></html>
